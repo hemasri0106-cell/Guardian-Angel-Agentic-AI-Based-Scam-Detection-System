@@ -1,0 +1,22 @@
+{
+    "dataset_size": 10,
+    "legitimate_count": 5,
+    "scam_count": 5,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "balanced_accuracy": 1.0,
+    "mcc": 1.0,
+    "kappa": 1.0,
+    "roc_auc": 1.0,
+    "true_positives": 5,
+    "true_negatives": 5,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "min_latency_ms": 797.99,
+    "max_latency_ms": 7944.88,
+    "average_latency_ms": 4194.88,
+    "median_latency_ms": 3913.2,
+    "p95_latency_ms": 7881.89
+}

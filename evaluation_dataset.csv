@@ -1,0 +1,501 @@
+id,message,is_scam,scam_type,difficulty,category
+1,"⚠️ SECURITY ALERT ⚠️ Bhai I accidentally transferred Rs 8,500 to your GPay number! Check screenshot. Kindly refund money to 9876543210 immediately God will bless you.",1,Wrong Transfer Scam,Hard,Wrong Transfer Scam
+2,Return pickup scheduled for tomorrow between 10 AM - 2 PM for order #12552. Keep package ready.,0,None,Medium,Shopping Confirmation
+3,"Grandma help me please!! I met with bad car accident in Pune. Police arrested me. Transfer Rs 50,000 urgently to GPay 9123456789 before jail. Don't tell Mom!",1,Emergency Scam,Hard,Emergency Scam
+4,Reminder: Your appointment with Dr. Sharma at Apollo Hospital is scheduled for tomorrow at 11:00 AM. Bring past reports.,0,None,Easy,Hospital Reminder
+5,Order Arriving: Valet Priya (9799889098) is near your location with your Zomato food order.,0,None,Easy,Food Delivery
+6,"Bhai Income Tax Refund Alert: Rs. 15,400 approved for your A/C! Claim refund instantly by entering bank details at http://incometax-refund-portal.tech Jaldi karo!",1,Phishing,Hard,Phishing
+7,"ALERT: Unrecognized transaction of Rs. 49,999 detected on your card. If not done by you, cancel immediately at http://cancel-txn-alert.online/sbi",1,Phishing,Hard,Phishing
+8,"Dear Customer, monthly statement for your HDFC Bank A/C XX9346 for July 2026 is generated. Check netbanking portal.",0,None,Medium,Bank Notification (Legitimate)
+9,Your Myntra order #402-94012 is confirmed. Delivery by tomorrow 5 PM.,0,None,Easy,Shopping Confirmation
+10,"Dear Customer, your NetBanking access is disabled. Update PAN card urgently at http://bit.ly/hdfcbank_verify to restore services.",1,Phishing,Hard,Phishing
+11,"Mummy call me back when you are free, need to discuss electricity bill.",0,None,Medium,Family Conversation
+12,Lab report ready: Your Blood Test results from Max Super Speciality are available on patient portal.,0,None,Medium,Hospital Reminder
+13,YOUR AMAZON ACCOUNT IS LOCKED DUE TO SUSPICIOUS ACTIVITY. VERIFY IDENTITY HERE: HTTP://AMAZON-SECURITY-LOGIN.VIP/VERIFY,1,Phishing,Medium,Phishing
+14,Delivered! Package #8812-80678 handed over to customer. Thank you for shopping with BigBasket.,0,None,Easy,Shopping Confirmation
+15,🚨 URGENT NOTICE 🚨 YOU HAVE WON 1 CRORE IN INTERNATIONAL LOTTERY!! Contact Manager Rana Pratap on WhatsApp +91-9876543210 to claim cash prize.,1,Prize Scam,Easy,Prize Scam
+16,CBI Digital Arrest Warning: A parcel containing illegal drugs and fake passports sent to Canada under your name was seized at Mumbai Customs. Stay on video call or get arrested.,1,Impersonation Scam,Hard,Impersonation Scam
+17,"urgent: your son priya suffered severe head injury and admitted in emergency icu. hospital demands rs. 40,000 immediate deposit. transfer to doctor upi dr.mehta@okaxis",1,Emergency Scam,Hard,Emergency Scam
+18,"Hey bro, are we meeting at cafe today around 6 PM?",0,None,Easy,Friends Chat
+19,your amazon account is locked due to suspicious activity. verify identity here: http://amazon-security-login.vip/verify,1,Phishing,Medium,Phishing
+20,"uncle ji, rahul is stuck at police station checkpoint. police taking rs 15,000 fine. send money quickly to gpay 9988776655 to save him.",1,Emergency Scam,Hard,Emergency Scam
+21,⚠️ SECURITY ALERT ⚠️ Aadhaar Update Required: Your Aadhaar card #XXXX-9542 will be deactivated tonight. Complete online KYC at http://uidai-kyc-fix.site,1,Phishing,Hard,Phishing
+22,"⚠️ SECURITY ALERT ⚠️ URGENT: Your son Deepak suffered severe head injury and admitted in emergency ICU. Hospital demands Rs. 40,000 immediate deposit. Transfer to doctor UPI dr.mehta@okaxis",1,Emergency Scam,Hard,Emergency Scam
+23,"i have sent rs. 15,000 to your gpay. please scan this qr code and type your 6-digit pin to collect the payment.",1,UPI Fraud,Hard,UPI Fraud
+24,"🚨 URGENT NOTICE 🚨 Uncle Ji, Rahul is stuck at police station checkpoint. Police taking Rs 15,000 fine. Send money quickly to GPay 9988776655 to save him.",1,Emergency Scam,Hard,Emergency Scam
+25,Out for delivery: Shipment #96474 from DMart. Agent: Amit (9883793389). Share OTP 3705 ONLY upon delivery.,0,None,Hard,Shopping Confirmation
+26,"HELLO SIR, CALLING FROM ICICI BANK HEAD OFFICE. YOUR ATM CARD IS BLOCKED. TELL ME 6-DIGIT OTP SENT TO YOUR MOBILE RIGHT NOW TO UNBLOCK.",1,OTP Scam,Hard,OTP Scam
+27,WhatsApp Verification Code: 576849. Do NOT share this code with anyone. (Scammer caller pretends to be customer support asking for code),1,OTP Scam,Medium,OTP Scam
+28,Billing receipt: Rs. 2500 received at Max Super Speciality OPD Billing desk. Receipt #1339.,0,None,Medium,Hospital Reminder
+29,Return pickup scheduled for tomorrow between 10 AM - 2 PM for order #40828. Keep package ready.,0,None,Medium,Shopping Confirmation
+30,"Dear Customer, you won a brand new Tata Nexon SUV in Shopping Scheme! Claim car by paying Rs. 12,000 RTO tax to GPay 9812049182.",1,Prize Scam,Easy,Prize Scam
+31,Bhai WhatsApp Verification Code: 333524. Do NOT share this code with anyone. (Scammer caller pretends to be customer support asking for code) Jaldi karo!,1,OTP Scam,Medium,OTP Scam
+32,Dear customer FedEx Courier Alert: Package #FDX9921 contains illegal substances. Call Police Sub-Inspector Verma at 9810291029 to avoid warrant. - Thanks,1,Impersonation Scam,Hard,Impersonation Scam
+33,TRAI Final Warning: Your mobile SIM number will be blocked within 2 hours due to illegal spam calls. Press 1 to speak with Telecom Officer.,1,Impersonation Scam,Medium,Impersonation Scam
+34,Billing receipt: Rs. 500 received at Apollo Hospital OPD Billing desk. Receipt #2524.,0,None,Medium,Hospital Reminder
+35,"Dad, we reached Mumbai safely. Traffic was heavy near airport.",0,None,Easy,Family Conversation
+36,"PAYTM CASHBACK OFFER! TAP LINK TO COLLECT RS. 2,499 CASH DIRECTLY TO PAYTM WALLET: UPI://PAY?PA=PAYTMCASH@UPI&AM=2499",1,UPI Fraud,Medium,UPI Fraud
+37,"Dear customer URGENT NOTICE: Rs. 25,000 wrong credit done into your bank account. Refund money to original sender immediately or face cybercrime police FIR. - Thanks",1,Wrong Transfer Scam,Hard,Wrong Transfer Scam
+38,Delivered! Package #8812-33416 handed over to customer. Thank you for shopping with Myntra.,0,None,Easy,Shopping Confirmation
+39,Reminder: Your appointment with Dr. Kulkarni at Max Super Speciality is scheduled for tomorrow at 11:00 AM. Bring past reports.,0,None,Easy,Hospital Reminder
+40,Delivered! Package #8812-76784 handed over to customer. Thank you for shopping with Swiggy.,0,None,Easy,Shopping Confirmation
+41,"I HAVE SENT RS. 15,000 TO YOUR GPAY. PLEASE SCAN THIS QR CODE AND TYPE YOUR 6-DIGIT PIN TO COLLECT THE PAYMENT.",1,UPI Fraud,Hard,UPI Fraud
+42,Your refund of Rs. 2499 for order #73653 has been processed back to your original payment method. - Uber,0,None,Hard,Shopping Confirmation
+43,🚨 URGENT NOTICE 🚨 FedEx Courier Alert: Package #FDX9921 contains illegal substances. Call Police Sub-Inspector Verma at 9810291029 to avoid warrant.,1,Impersonation Scam,Hard,Impersonation Scam
+44,"Dear Patient, your follow-up checkup with Dr. Rao is confirmed for 14-AUG at 4:30 PM.",0,None,Easy,Hospital Reminder
+45,"Dude, did you watch yesterday's cricket match? What a final over!",0,None,Easy,Friends Chat
+46,Delivered! Package #8812-79163 handed over to customer. Thank you for shopping with DMart.,0,None,Easy,Shopping Confirmation
+47,"Hi Mom, dinner is ready. Please come downstairs.",0,None,Easy,Family Conversation
+48,"Beta, please order 1kg Aashirvaad Atta from BigBasket when you get time.",0,None,Medium,Family Conversation
+49,cbi digital arrest warning: a parcel containing illegal drugs and fake passports sent to canada under your name was seized at mumbai customs. stay on video call or get arrested.,1,Impersonation Scam,Hard,Impersonation Scam
+50,"Hi Beta, dinner is ready. Please come downstairs.",0,None,Easy,Family Conversation
+51,Your refund of Rs. 299 for order #31174 has been processed back to your original payment method. - Myntra,0,None,Hard,Shopping Confirmation
+52,"Dear Patient, your follow-up checkup with Dr. Mehta is confirmed for 19-AUG at 4:30 PM.",0,None,Easy,Hospital Reminder
+53,"Dear Customer, monthly statement for your ICICI Bank A/C XX9977 for July 2026 is generated. Check netbanking portal.",0,None,Medium,Bank Notification (Legitimate)
+54,"⚠️ SECURITY ALERT ⚠️ Uncle Ji, Rahul is stuck at police station checkpoint. Police taking Rs 15,000 fine. Send money quickly to GPay 9988776655 to save him.",1,Emergency Scam,Hard,Emergency Scam
+55,Reminder: Your appointment with Dr. Sharma at Max Super Speciality is scheduled for tomorrow at 11:00 AM. Bring past reports.,0,None,Easy,Hospital Reminder
+56,Out for delivery: Shipment #99593 from Zomato. Agent: Kavita (9891756179). Share OTP 3803 ONLY upon delivery.,0,None,Hard,Shopping Confirmation
+57,Rs. 1500 debited from A/C XX8022 on 6-JUL at BigBasket. Bal: Rs. 75515. - Kotak Mahindra,0,None,Hard,Bank Notification (Legitimate)
+58,"Dad, we reached Bengaluru safely. Traffic was heavy near airport.",0,None,Easy,Family Conversation
+59,"Dear Patient, your follow-up checkup with Dr. Rao is confirmed for 18-AUG at 4:30 PM.",0,None,Easy,Hospital Reminder
+60,Item dispatched: Order #36365 has left seller facility. Track live status on DMart app.,0,None,Medium,Shopping Confirmation
+61,"GRANDMA HELP ME PLEASE!! I MET WITH BAD CAR ACCIDENT IN MUMBAI. POLICE ARRESTED ME. TRANSFER RS 50,000 URGENTLY TO GPAY 9123456789 BEFORE JAIL. DON'T TELL MOM!",1,Emergency Scam,Hard,Emergency Scam
+62,Lucky Winner Alert: Congratulations! You won iPhone 15 Pro. Pay shipping fee Rs. 999 to claim gift: http://claim-iphone.xyz,1,Prize Scam,Medium,Prize Scam
+63,"🚨 URGENT NOTICE 🚨 Bank Alert: Verification code sent for debit of Rs 45,000. Read OTP to official to CANCEL transaction.",1,OTP Scam,Hard,OTP Scam
+64,"⚠️ SECURITY ALERT ⚠️ Paytm Cashback Offer! Tap link to collect Rs. 2,499 cash directly to Paytm Wallet: upi://pay?pa=paytmcash@upi&am=2499",1,UPI Fraud,Medium,UPI Fraud
+65,Your refund of Rs. 2499 for order #77839 has been processed back to your original payment method. - DMart,0,None,Hard,Shopping Confirmation
+66,"Rajesh, please call me urgently regarding tomorrow's plan.",0,None,Medium,Friends Chat
+67,Bhai URGENT: Your Axis Bank account XX1829 is SUSPENDED due to unupdated KYC. Click http://axisbank-kyc-update.xyz to verify immediately or account blocked permanently. Jaldi karo!,1,Phishing,Hard,Phishing
+68,Order update: Your shipment from Amazon is delayed due to weather. New delivery: 14-AUG.,0,None,Easy,Shopping Confirmation
+69,Reminder: Your appointment with Dr. Mehta at AIIMS is scheduled for tomorrow at 11:00 AM. Bring past reports.,0,None,Easy,Hospital Reminder
+70,"Bhai Hello Sir, calling from Kotak Mahindra Head Office. Your ATM card is blocked. Tell me 6-digit OTP sent to your mobile right now to unblock. Jaldi karo!",1,OTP Scam,Hard,OTP Scam
+71,"Papa, my wallet and phone were stolen during train journey. I am using stranger phone. Send Rs 10,000 to this UPI ID urgently: 9876500000@ybl",1,Emergency Scam,Hard,Emergency Scam
+72,URGENT: Your Kotak Mahindra account XX5336 is SUSPENDED due to unupdated KYC. Click http://kotakmahindra-kyc-update.xyz to verify immediately or account blocked permanently.,1,Phishing,Hard,Phishing
+73,"🚨 URGENT NOTICE 🚨 Hello Sir, calling from Punjab National Bank Head Office. Your ATM card is blocked. Tell me 6-digit OTP sent to your mobile right now to unblock.",1,OTP Scam,Hard,OTP Scam
+74,"Grandma help me please!! I met with bad car accident in Chennai. Police arrested me. Transfer Rs 50,000 urgently to GPay 9123456789 before jail. Don't tell Mom!",1,Emergency Scam,Hard,Emergency Scam
+75,customer support: we are updating your sim card to 5g network. please read out the 6-digit verification code you just received.,1,OTP Scam,Hard,OTP Scam
+76,"URGENT NOTICE: Rs. 25,000 wrong credit done into your bank acct. Refund money to original sender immedtly or face cybercrime police FIR.",1,Wrong Transfer Scam,Hard,Wrong Transfer Scam
+77,"Dear customer Sir I mistakenly sent Rs 12,000 to your PhonePe account instead of my sister! Please be kind and transfer back Rs 12,000 to my UPI ID refund@ybl urgently. - Thanks",1,Wrong Transfer Scam,Hard,Wrong Transfer Scam
+78,Out for delivery: Shipment #30730 from Myntra. Agent: Kavita (9810435578). Share OTP 5315 ONLY upon delivery.,0,None,Hard,Shopping Confirmation
+79,URGENT: YOUR HDFC BANK ACCOUNT XX3320 IS SUSPENDED DUE TO UNUPDATED KYC. CLICK HTTP://HDFCBANK-KYC-UPDATE.XYZ TO VERIFY IMMEDIATELY OR ACCOUNT BLOCKED PERMANENTLY.,1,Phishing,Hard,Phishing
+80,🚨 URGENT NOTICE 🚨 Aadhaar Update Required: Your Aadhaar card #XXXX-6327 will be deactivated tonight. Complete online KYC at http://uidai-kyc-fix.site,1,Phishing,Hard,Phishing
+81,"Kotak Mahindra: Security alert - Successful login recorded on Web Portal at 19-JUL. If suspicious, lock netbanking on official app.",0,None,Hard,Bank Notification (Legitimate)
+82,Your BigBasket order #402-18834 is confirmed. Delivery by tomorrow 5 PM.,0,None,Easy,Shopping Confirmation
+83,"⚠️ SECURITY ALERT ⚠️ Dear Customer, your NetBanking access is disabled. Update PAN card urgently at http://bit.ly/kotakmahindra_verify to restore services.",1,Phishing,Hard,Phishing
+84,"Dear Patient, your follow-up checkup with Dr. Kulkarni is confirmed for 24-AUG at 4:30 PM.",0,None,Easy,Hospital Reminder
+85,"Dear customer Bhai I accidentally transferred Rs 8,500 to your GPay number! Check screenshot. Kindly refund money to 9876543210 immediately God will bless you. - Thanks",1,Wrong Transfer Scam,Hard,Wrong Transfer Scam
+86,Out for delivery: Shipment #46509 from Uber. Agent: Suresh (9843528453). Share OTP 2235 ONLY upon delivery.,0,None,Hard,Shopping Confirmation
+87,Billing receipt: Rs. 500 received at Fortis Healthcare OPD Billing desk. Receipt #9779.,0,None,Medium,Hospital Reminder
+88,"dear customer, you won a brand new tata nexon suv in shopping scheme! claim car by paying rs. 12,000 rto tax to gpay 9812049182.",1,Prize Scam,Easy,Prize Scam
+89,trai final warning: your mobile sim number will be blocked within 2 hours due to illegal spam calls. press 1 to speak with telecom officer.,1,Impersonation Scam,Medium,Impersonation Scam
+90,🚨 URGENT NOTICE 🚨 Electricity Officer Notice: Your electricity power connection will be DISCONNECTED tonight at 9:30 PM due to unpaid bill. Call Officer Sharma at 9876500000 immediately.,1,Impersonation Scam,Hard,Impersonation Scam
+91,"🚨 URGENT NOTICE 🚨 I have sent Rs. 15,000 to your GPay. Please scan this QR code and type your 6-digit PIN to collect the payment.",1,UPI Fraud,Hard,UPI Fraud
+92,WhatsApp Verification Code: 868677. Do NOT share this code with anyone. (Scammer caller pretends to be customer support asking for code),1,OTP Scam,Medium,OTP Scam
+93,"dear customer, your netbanking access is disabled. update pan card urgently at http://bit.ly/axisbank_verify to restore services.",1,Phishing,Hard,Phishing
+94,Bhai WhatsApp Verification Code: 386488. Do NOT share this code with anyone. (Scammer caller pretends to be customer support asking for code) Jaldi karo!,1,OTP Scam,Medium,OTP Scam
+95,"🚨 URGENT NOTICE 🚨 URGENT: Your son Vikram suffered severe head injury and admitted in emergency ICU. Hospital demands Rs. 40,000 immediate deposit. Transfer to doctor UPI dr.mehta@okaxis",1,Emergency Scam,Hard,Emergency Scam
+96,"Bank Alert: Verification code sent for debit of Rs 45,000. Read OTP to official to CANCEL transaction.",1,OTP Scam,Hard,OTP Scam
+97,Your refund of Rs. 2499 for order #96374 has been processed back to your original payment method. - BigBasket,0,None,Hard,Shopping Confirmation
+98,Your DMart order #402-73699 is confirmed. Delivery by tomorrow 5 PM.,0,None,Easy,Shopping Confirmation
+99,"Bhai You received a money transfer of Rs 25,000 from Government Subsidy! Click here to accept payment in GPay: http://gpay-claim.com/pay Jaldi karo!",1,UPI Fraud,Hard,UPI Fraud
+100,"Mummy, take rest today. We will order dinner from outside.",0,None,Easy,Family Conversation
+101,Office Notice: Team sync meeting moved to 3:00 PM in Conference Room B.,0,None,Easy,Office Email
+102,"URGENT: Your son Deepak suffered severe head injury and admitted in emergency ICU. Hospital demands Rs. 40,000 immediate deposit. Transfer to doctor UPI dr.mehta@okaxis",1,Emergency Scam,Hard,Emergency Scam
+103,"Dad, we reached Hyderabad safely. Traffic was heavy near airport.",0,None,Easy,Family Conversation
+104,"Income Tax Refund Alert: Rs. 15,400 approved for your A/C! Claim refund instantly by entering bank details at http://incometax-refund-portal.tech",1,Phishing,Hard,Phishing
+105,"Dear customer Uncle Ji, Rahul is stuck at police station checkpoint. Police taking Rs 15,000 fine. Send money quickly to GPay 9988776655 to save him. - Thanks",1,Emergency Scam,Hard,Emergency Scam
+106,Delivered! Package #8812-42087 handed over to customer. Thank you for shopping with Zomato.,0,None,Easy,Shopping Confirmation
+107,Aadhaar Update Required: Your Aadhaar card #XXXX-7333 will be deactivated tonight. Complete online KYC at http://uidai-kyc-fix.site,1,Phishing,Hard,Phishing
+108,"Dear Patient, your follow-up checkup with Dr. Kulkarni is confirmed for 14-AUG at 4:30 PM.",0,None,Easy,Hospital Reminder
+109,Dear customer WhatsApp Verification Code: 127172. Do NOT share this code with anyone. (Scammer caller pretends to be customer support asking for code) - Thanks,1,OTP Scam,Medium,OTP Scam
+110,Transaction successful! Rs. 12500 transferred to Amit A/C XX8238. Ref: 32775593. - ICICI Bank,0,None,Medium,Bank Notification (Legitimate)
+111,940346 is your secret OTP for login to Axis Bank Internet Banking. Valid for 5 mins. NEVER share OTP with anyone.,0,None,Hard,Bank Notification (Legitimate)
+112,"URGENT: Your son Ananya suffered severe head injury and admitted in emergency ICU. Hospital demands Rs. 40,000 immediate deposit. Transfer to doctor UPI dr.mehta@okaxis",1,Emergency Scam,Hard,Emergency Scam
+113,"sir i mistakenly sent rs 12,000 to your phonepe account instead of my sister! please be kind and transfer back rs 12,000 to my upi id refund@ybl urgently.",1,Wrong Transfer Scam,Hard,Wrong Transfer Scam
+114,"Rohan ji, please send me the recipe for samosa on WhatsApp.",0,None,Easy,Family Conversation
+115,Dear customer Aadhaar Update Required: Your Aadhaar card #XXXX-5631 will be deactivated tonight. Complete online KYC at http://uidai-kyc-fix.site - Thanks,1,Phishing,Hard,Phishing
+116,"urgent notice: rs. 25,000 wrong credit done into your bank account. refund money to original sender immediately or face cybercrime police fir.",1,Wrong Transfer Scam,Hard,Wrong Transfer Scam
+117,"Dear Patient, your follow-up checkup with Dr. Kulkarni is confirmed for 11-AUG at 4:30 PM.",0,None,Easy,Hospital Reminder
+118,Billing receipt: Rs. 1200 received at AIIMS OPD Billing desk. Receipt #9824.,0,None,Medium,Hospital Reminder
+119,"Dear Customer, monthly statement for your SBI A/C XX1590 for July 2026 is generated. Check netbanking portal.",0,None,Medium,Bank Notification (Legitimate)
+120,Delivered! Package #8812-87397 handed over to customer. Thank you for shopping with Amazon.,0,None,Easy,Shopping Confirmation
+121,"Dear Patient, your follow-up checkup with Dr. Mehta is confirmed for 13-AUG at 4:30 PM.",0,None,Easy,Hospital Reminder
+122,"Dear Patient, your follow-up checkup with Dr. Sharma is confirmed for 21-AUG at 4:30 PM.",0,None,Easy,Hospital Reminder
+123,"Dear customer You received a money transfer of Rs 25,000 from Government Subsidy! Click here to accept payment in GPay: http://gpay-claim.com/pay - Thanks",1,UPI Fraud,Hard,UPI Fraud
+124,Transaction successful! Rs. 12500 transferred to Sanjay A/C XX4571. Ref: 32520277. - Kotak Mahindra,0,None,Medium,Bank Notification (Legitimate)
+125,Reminder: Your appointment with Dr. Sharma at AIIMS is scheduled for tomorrow at 11:00 AM. Bring past reports.,0,None,Easy,Hospital Reminder
+126,Billing receipt: Rs. 2500 received at Manipal Hospital OPD Billing desk. Receipt #3594.,0,None,Medium,Hospital Reminder
+127,"⚠️ SECURITY ALERT ⚠️ URGENT: Your son Pooja suffered severe head injury and admitted in emergency ICU. Hospital demands Rs. 40,000 immediate deposit. Transfer to doctor UPI dr.mehta@okaxis",1,Emergency Scam,Hard,Emergency Scam
+128,Reminder: Your appointment with Dr. Rao at Max Super Speciality is scheduled for tomorrow at 11:00 AM. Bring past reports.,0,None,Easy,Hospital Reminder
+129,"HDFC Bank: Security alert - Successful login recorded on Web Portal at 19-JUL. If suspicious, lock netbanking on official app.",0,None,Hard,Bank Notification (Legitimate)
+130,Dear customer TRAI Final Warning: Your mobile SIM number will be blocked within 2 hours due to illegal spam calls. Press 1 to speak with Telecom Officer. - Thanks,1,Impersonation Scam,Medium,Impersonation Scam
+131,Happy weekend! Let's catch up over coffee this Saturday.,0,None,Easy,Friends Chat
+132,Rs. 4200 debited from A/C XX3546 on 20-JUL at Swiggy. Bal: Rs. 51930. - SBI,0,None,Hard,Bank Notification (Legitimate)
+133,"⚠️ SECURITY ALERT ⚠️ URGENT: Your son Meena suffered severe head injury and admitted in emergency ICU. Hospital demands Rs. 40,000 immediate deposit. Transfer to doctor UPI dr.mehta@okaxis",1,Emergency Scam,Hard,Emergency Scam
+134,"⚠️ SECURITY ALERT ⚠️ I have sent Rs. 15,000 to your GPay. Please scan this QR code and type your 6-digit PIN to collect the payment.",1,UPI Fraud,Hard,UPI Fraud
+135,"Axis Bank: Security alert - Successful login recorded on Web Portal at 9-JUL. If suspicious, lock netbanking on official app.",0,None,Hard,Bank Notification (Legitimate)
+136,Item dispatched: Order #93886 has left seller facility. Track live status on Zomato app.,0,None,Medium,Shopping Confirmation
+137,Billing receipt: Rs. 2500 received at Fortis Healthcare OPD Billing desk. Receipt #2940.,0,None,Medium,Hospital Reminder
+138,"Hi Rohan, dinner is ready. Please come downstairs.",0,None,Easy,Family Conversation
+139,"Dad, we reached Delhi safely. Traffic was heavy near airport.",0,None,Easy,Family Conversation
+140,⚠️ SECURITY ALERT ⚠️ CBI Digital Arrest Warning: A parcel containing illegal drugs and fake passports sent to Canada under your name was seized at Mumbai Customs. Stay on video call or get arrested.,1,Impersonation Scam,Hard,Impersonation Scam
+141,Return pickup scheduled for tomorrow between 10 AM - 2 PM for order #60019. Keep package ready.,0,None,Medium,Shopping Confirmation
+142,Billing receipt: Rs. 1200 received at Max Super Speciality OPD Billing desk. Receipt #9199.,0,None,Medium,Hospital Reminder
+143,fedex courier alert: package #fdx9921 contains illegal substances. call police sub-inspector verma at 9810291029 to avoid warrant.,1,Impersonation Scam,Hard,Impersonation Scam
+144,Return pickup scheduled for tomorrow between 10 AM - 2 PM for order #17685. Keep package ready.,0,None,Medium,Shopping Confirmation
+145,CBI DIGITAL ARREST WARNING: A PARCEL CONTAINING ILLEGAL DRUGS AND FAKE PASSPORTS SENT TO CANADA UNDER YOUR NAME WAS SEIZED AT MUMBAI CUSTOMS. STAY ON VIDEO CALL OR GET ARRESTED.,1,Impersonation Scam,Hard,Impersonation Scam
+146,"Sir I mistakenly sent Rs 12,000 to your PhonePe acct instead of my sister! Plz be kind and transfer back Rs 12,000 to my UPI ID refund@ybl urgently.",1,Wrong Transfer Scam,Hard,Wrong Transfer Scam
+147,"Beta ji, please send me the recipe for samosa on WhatsApp.",0,None,Easy,Family Conversation
+148,Reminder: Your appointment with Dr. Rao at Manipal Hospital is scheduled for tomorrow at 11:00 AM. Bring past reports.,0,None,Easy,Hospital Reminder
+149,"🚨 URGENT NOTICE 🚨 CONGRATULATIONS! Your mobile number won Rs. 25,00,000 in KBC Lucky Draw! Pay processing fee of Rs. 5,500 to UPI ID kbcwin@upi to release cheque.",1,Prize Scam,Easy,Prize Scam
+150,Dear customer Your Netflix account billing failed. Update credit card details now at http://netflix-payment-fix.top to avoid account suspension. - Thanks,1,Phishing,Medium,Phishing
+151,"Haan beta, I reached home. Don't worry, uncle dropped me.",0,None,Medium,Family Conversation
+152,217308 is your secret OTP for login to SBI Internet Banking. Valid for 5 mins. NEVER share OTP with anyone.,0,None,Hard,Bank Notification (Legitimate)
+153,Return pickup scheduled for tomorrow between 10 AM - 2 PM for order #46463. Keep package ready.,0,None,Medium,Shopping Confirmation
+154,"Aunty ji, please give medicine to uncle on time at 8 PM.",0,None,Easy,Family Conversation
+155,"Rs. 10,000 pending cash prize credited! Open PhonePe app and enter your UPI PIN to receive money in bank acct immedtly.",1,UPI Fraud,Hard,UPI Fraud
+156,Bhai Your Amazon account is locked due to suspicious activity. Verify identity here: http://amazon-security-login.vip/verify Jaldi karo!,1,Phishing,Medium,Phishing
+157,"Mummy, did you get the fruits I sent via Swiggy Instamart?",0,None,Medium,Family Conversation
+158,Billing receipt: Rs. 2500 received at Manipal Hospital OPD Billing desk. Receipt #9117.,0,None,Medium,Hospital Reminder
+159,"URGENT: Your son Suresh suffered severe head injury and admitted in emergency ICU. Hospital demands Rs. 40,000 immediate deposit. Transfer to doctor UPI dr.mehta@okaxis",1,Emergency Scam,Hard,Emergency Scam
+160,Order update: Your shipment from Zomato is delayed due to weather. New delivery: 14-AUG.,0,None,Easy,Shopping Confirmation
+161,OTP for your Swiggy delivery is 5956. Please share only with delivery executive upon receiving food.,0,None,Hard,Food Delivery
+162,"Bhai URGENT NOTICE: Rs. 25,000 wrong credit done into your bank account. Refund money to original sender immediately or face cybercrime police FIR. Jaldi karo!",1,Wrong Transfer Scam,Hard,Wrong Transfer Scam
+163,"CONGRATULATIONS! YOUR MOBILE NUMBER WON RS. 25,00,000 IN KBC LUCKY DRAW! PAY PROCESSING FEE OF RS. 5,500 TO UPI ID KBCWIN@UPI TO RELEASE CHEQUE.",1,Prize Scam,Easy,Prize Scam
+164,"Uncle ji, please send me the recipe for samosa on WhatsApp.",0,None,Easy,Family Conversation
+165,"Dear SBI user, your reward points Rs 5,000 are processing. Please tell the OTP received on SMS to agent on line to confirm credit.",1,OTP Scam,Hard,OTP Scam
+166,"🚨 URGENT NOTICE 🚨 Dear Customer, your NetBanking access is disabled. Update PAN card urgently at http://bit.ly/axisbank_verify to restore services.",1,Phishing,Hard,Phishing
+167,"Hi Sneha, dinner is ready. Please come downstairs.",0,None,Easy,Family Conversation
+168,"Papa, I deposited Rs 15,000 in your account for monthly expenses.",0,None,Hard,Family Conversation
+169,"🚨 URGENT NOTICE 🚨 Grandma help me please!! I met with bad car accident in Bengaluru. Police arrested me. Transfer Rs 50,000 urgently to GPay 9123456789 before jail. Don't tell Mom!",1,Emergency Scam,Hard,Emergency Scam
+170,Your Swiggy order is being prepared by restaurant. Delivery executive Arjun assigned.,0,None,Easy,Food Delivery
+171,Priya here. Sending you the photos from our Goa trip!,0,None,Easy,Friends Chat
+172,"Dear Patient, your follow-up checkup with Dr. Sharma is confirmed for 13-AUG at 4:30 PM.",0,None,Easy,Hospital Reminder
+173,"Hello Sir, calling from ICICI Bank Head Office. Your ATM card is blocked. Tell me 6-digit OTP sent to your mobile right now to unblock.",1,OTP Scam,Hard,OTP Scam
+174,Transaction successful! Rs. 4200 transferred to Ananya A/C XX6050. Ref: 43491314. - SBI,0,None,Medium,Bank Notification (Legitimate)
+175,Rs. 12500 credited to A/C XX5325 on 28-JUL by UPI/IMPS. Bal: Rs. 47914. - SBI,0,None,Hard,Bank Notification (Legitimate)
+176,Lab report ready: Your Blood Test results from Fortis Healthcare are available on patient portal.,0,None,Medium,Hospital Reminder
+177,"BANK ALERT: VERIFICATION CODE SENT FOR DEBIT OF RS 45,000. READ OTP TO OFFICIAL TO CANCEL TRANSACTION.",1,OTP Scam,Hard,OTP Scam
+178,Reminder: Your appointment with Dr. Mehta at Fortis Healthcare is scheduled for tomorrow at 11:00 AM. Bring past reports.,0,None,Easy,Hospital Reminder
+179,468845 is your secret OTP for login to Punjab National Bank Internet Banking. Valid for 5 mins. NEVER share OTP with anyone.,0,None,Hard,Bank Notification (Legitimate)
+180,"Bhai Rs. 10,000 pending cash prize credited! Open PhonePe app and enter your UPI PIN to receive money in bank account immediately. Jaldi karo!",1,UPI Fraud,Hard,UPI Fraud
+181,"Dear Customer, your NetBanking access is disabled. Update PAN card urgently at http://bit.ly/punjabnationalbank_verify to restore services.",1,Phishing,Hard,Phishing
+182,"Dear Patient, your follow-up checkup with Dr. Sharma is confirmed for 19-AUG at 4:30 PM.",0,None,Easy,Hospital Reminder
+183,TRAI FINAL WARNING: YOUR MOBILE SIM NUMBER WILL BE BLOCKED WITHIN 2 HOURS DUE TO ILLEGAL SPAM CALLS. PRESS 1 TO SPEAK WITH TELECOM OFFICER.,1,Impersonation Scam,Medium,Impersonation Scam
+184,AADHAAR UPDATE REQUIRED: YOUR AADHAAR CARD #XXXX-1982 WILL BE DEACTIVATED TONIGHT. COMPLETE ONLINE KYC AT HTTP://UIDAI-KYC-FIX.SITE,1,Phishing,Hard,Phishing
+185,Your Netflix account billing failed. Update credit card details now at http://netflix-payment-fix.top to avoid account suspension.,1,Phishing,Medium,Phishing
+186,Rs. 4200 debited from A/C XX5451 on 18-JUL at Zomato. Bal: Rs. 56904. - Punjab National Bank,0,None,Hard,Bank Notification (Legitimate)
+187,olx buyer: sir i sent rs 5000 advance for your furniture. accept upi collect request on phonepe to get money into your account.,1,UPI Fraud,Hard,UPI Fraud
+188,Order update: Your shipment from Swiggy is delayed due to weather. New delivery: 14-AUG.,0,None,Easy,Shopping Confirmation
+189,"Dear Patient, your follow-up checkup with Dr. Kulkarni is confirmed for 17-AUG at 4:30 PM.",0,None,Easy,Hospital Reminder
+190,Reminder: Your appointment with Dr. Verma at Apollo Hospital is scheduled for tomorrow at 11:00 AM. Bring past reports.,0,None,Easy,Hospital Reminder
+191,your netflix account billing failed. update credit card details now at http://netflix-payment-fix.top to avoid account suspension.,1,Phishing,Medium,Phishing
+192,Bhai YOU HAVE WON 1 CRORE IN INTERNATIONAL LOTTERY!! Contact Manager Rana Pratap on WhatsApp +91-9876543210 to claim cash prize. Jaldi karo!,1,Prize Scam,Easy,Prize Scam
+193,"Bhai Bank Alert: Verification code sent for debit of Rs 45,000. Read OTP to official to CANCEL transaction. Jaldi karo!",1,OTP Scam,Hard,OTP Scam
+194,Bhai Lucky Winner Alert: Congratulations! You won iPhone 15 Pro. Pay shipping fee Rs. 999 to claim gift: http://claim-iphone.xyz Jaldi karo!,1,Prize Scam,Medium,Prize Scam
+195,Order Arriving: Valet Amit (9742787299) is near your location with your Swiggy food order.,0,None,Easy,Food Delivery
+196,Billing receipt: Rs. 2500 received at AIIMS OPD Billing desk. Receipt #2121.,0,None,Medium,Hospital Reminder
+197,"Dear Customer, monthly statement for your Punjab National Bank A/C XX7865 for July 2026 is generated. Check netbanking portal.",0,None,Medium,Bank Notification (Legitimate)
+198,Item dispatched: Order #11934 has left seller facility. Track live status on Uber app.,0,None,Medium,Shopping Confirmation
+199,"Dear Customer, monthly statement for your Kotak Mahindra A/C XX1333 for July 2026 is generated. Check netbanking portal.",0,None,Medium,Bank Notification (Legitimate)
+200,"⚠️ SECURITY ALERT ⚠️ Dear SBI user, your reward points Rs 5,000 are processing. Please tell the OTP received on SMS to agent on line to confirm credit.",1,OTP Scam,Hard,OTP Scam
+201,FEDEX COURIER ALERT: PACKAGE #FDX9921 CONTAINS ILLEGAL SUBSTANCES. CALL POLICE SUB-INSPECTOR VERMA AT 9810291029 TO AVOID WARRANT.,1,Impersonation Scam,Hard,Impersonation Scam
+202,Out for delivery: Shipment #41195 from BigBasket. Agent: Priya (9899788677). Share OTP 8953 ONLY upon delivery.,0,None,Hard,Shopping Confirmation
+203,Billing receipt: Rs. 2500 received at AIIMS OPD Billing desk. Receipt #5342.,0,None,Medium,Hospital Reminder
+204,Reminder: Your appointment with Dr. Rao at Apollo Hospital is scheduled for tomorrow at 11:00 AM. Bring past reports.,0,None,Easy,Hospital Reminder
+205,"Dear Patient, your follow-up checkup with Dr. Mehta is confirmed for 25-AUG at 4:30 PM.",0,None,Easy,Hospital Reminder
+206,Billing receipt: Rs. 1200 received at Max Super Speciality OPD Billing desk. Receipt #1043.,0,None,Medium,Hospital Reminder
+207,Reminder: Your appointment with Dr. Kulkarni at Manipal Hospital is scheduled for tomorrow at 11:00 AM. Bring past reports.,0,None,Easy,Hospital Reminder
+208,Order update: Your shipment from Myntra is delayed due to weather. New delivery: 14-AUG.,0,None,Easy,Shopping Confirmation
+209,"Dear customer CRITICAL: Your SBI rewards points worth Rs. 9,850 are expiring today! Redeem cash directly to bank account at http://sbi-reward-points.info - Thanks",1,Phishing,Medium,Phishing
+210,"🚨 URGENT NOTICE 🚨 Papa, my wallet and phone were stolen during train journey. I am using stranger phone. Send Rs 10,000 to this UPI ID urgently: 9876500000@ybl",1,Emergency Scam,Hard,Emergency Scam
+211,"⚠️ SECURITY ALERT ⚠️ URGENT NOTICE: Rs. 25,000 wrong credit done into your bank account. Refund money to original sender immediately or face cybercrime police FIR.",1,Wrong Transfer Scam,Hard,Wrong Transfer Scam
+212,"SBI: Security alert - Successful login recorded on Web Portal at 28-JUL. If suspicious, lock netbanking on official app.",0,None,Hard,Bank Notification (Legitimate)
+213,"GRANDMA HELP ME PLEASE!! I MET WITH BAD CAR ACCIDENT IN PUNE. POLICE ARRESTED ME. TRANSFER RS 50,000 URGENTLY TO GPAY 9123456789 BEFORE JAIL. DON'T TELL MOM!",1,Emergency Scam,Hard,Emergency Scam
+214,Olx Buyer: Sir I sent Rs 5000 advance for your furniture. Accept UPI collect request on PhonePe to get money into your acct.,1,UPI Fraud,Hard,UPI Fraud
+215,"CRITICAL: Your SBI rewards points worth Rs. 9,850 are expiring today! Redeem cash directly to bank acct at http://sbi-reward-points.info",1,Phishing,Medium,Phishing
+216,"Dear customer Hello Sir, calling from Axis Bank Head Office. Your ATM card is blocked. Tell me 6-digit OTP sent to your mobile right now to unblock. - Thanks",1,OTP Scam,Hard,OTP Scam
+217,"Bhai CONGRATULATIONS! Your mobile number won Rs. 25,00,000 in KBC Lucky Draw! Pay processing fee of Rs. 5,500 to UPI ID kbcwin@upi to release cheque. Jaldi karo!",1,Prize Scam,Easy,Prize Scam
+218,Reminder: Your appointment with Dr. Verma at Manipal Hospital is scheduled for tomorrow at 11:00 AM. Bring past reports.,0,None,Easy,Hospital Reminder
+219,"Uncle Ji, Rahul is stuck at police station checkpoint. Police taking Rs 15,000 fine. Send money quickly to GPay 9988776655 to save him.",1,Emergency Scam,Hard,Emergency Scam
+220,Billing receipt: Rs. 1200 received at AIIMS OPD Billing desk. Receipt #5526.,0,None,Medium,Hospital Reminder
+221,Bhai CBI Digital Arrest Warning: A parcel containing illegal drugs and fake passports sent to Canada under your name was seized at Mumbai Customs. Stay on video call or get arrested. Jaldi karo!,1,Impersonation Scam,Hard,Impersonation Scam
+222,Bhai Olx Buyer: Sir I sent Rs 5000 advance for your furniture. Accept UPI collect request on PhonePe to get money into your account. Jaldi karo!,1,UPI Fraud,Hard,UPI Fraud
+223,"Bhai 500 rs GPay kar de, I will transfer back evening.",0,None,Hard,Friends Chat
+224,Billing receipt: Rs. 500 received at Max Super Speciality OPD Billing desk. Receipt #1986.,0,None,Medium,Hospital Reminder
+225,Transaction successful! Rs. 12500 transferred to Sanjay A/C XX3607. Ref: 43183955. - Axis Bank,0,None,Medium,Bank Notification (Legitimate)
+226,WhatsApp Verification Code: 906066. Do NOT share this code with anyone. (Scammer caller pretends to be customer support asking for code),1,OTP Scam,Medium,OTP Scam
+227,"Dear Patient, your follow-up checkup with Dr. Verma is confirmed for 12-AUG at 4:30 PM.",0,None,Easy,Hospital Reminder
+228,"Bhai I accidentally transferred Rs 8,500 to your GPay number! Check screenshot. Kindly refund money to 9876543210 immediately God will bless you.",1,Wrong Transfer Scam,Hard,Wrong Transfer Scam
+229,Dear customer CBI Digital Arrest Warning: A parcel containing illegal drugs and fake passports sent to Canada under your name was seized at Mumbai Customs. Stay on video call or get arrested. - Thanks,1,Impersonation Scam,Hard,Impersonation Scam
+230,Return pickup scheduled for tomorrow between 10 AM - 2 PM for order #37653. Keep package ready.,0,None,Medium,Shopping Confirmation
+231,Enjoy your meal! Order #654634 delivered successfully. Rate your experience on Swiggy.,0,None,Easy,Food Delivery
+232,Your Uber order #402-34931 is confirmed. Delivery by tomorrow 5 PM.,0,None,Easy,Shopping Confirmation
+233,"URGENT NOTICE: Rs. 25,000 wrong credit done into your bank account. Refund money to original sender immediately or face cybercrime police FIR.",1,Wrong Transfer Scam,Hard,Wrong Transfer Scam
+234,"Grandma, your spectacles are kept on the dining table next to television.",0,None,Easy,Family Conversation
+235,"⚠️ SECURITY ALERT ⚠️ Income Tax Refund Alert: Rs. 15,400 approved for your A/C! Claim refund instantly by entering bank details at http://incometax-refund-portal.tech",1,Phishing,Hard,Phishing
+236,🚨 URGENT NOTICE 🚨 Customer Support: We are updating your SIM card to 5G network. Please read out the 6-digit verification code you just received.,1,OTP Scam,Hard,OTP Scam
+237,"⚠️ SECURITY ALERT ⚠️ Sir I mistakenly sent Rs 12,000 to your PhonePe account instead of my sister! Please be kind and transfer back Rs 12,000 to my UPI ID refund@ybl urgently.",1,Wrong Transfer Scam,Hard,Wrong Transfer Scam
+238,Billing receipt: Rs. 2500 received at Apollo Hospital OPD Billing desk. Receipt #1672.,0,None,Medium,Hospital Reminder
+239,"Alert: Your Kotak Mahindra credit card ending XX7906 was used for Rs. 4200 at Amazon. If not done by you, report to bank.",0,None,Hard,Bank Notification (Legitimate)
+240,Billing receipt: Rs. 2500 received at Fortis Healthcare OPD Billing desk. Receipt #6419.,0,None,Medium,Hospital Reminder
+241,"Bhai Grandma help me please!! I met with bad car accident in Bengaluru. Police arrested me. Transfer Rs 50,000 urgently to GPay 9123456789 before jail. Don't tell Mom! Jaldi karo!",1,Emergency Scam,Hard,Emergency Scam
+242,Reminder: Your appointment with Dr. Rao at Fortis Healthcare is scheduled for tomorrow at 11:00 AM. Bring past reports.,0,None,Easy,Hospital Reminder
+243,URGENT: Your SBI acct XX4641 is SUSPENDED due to unupdated KYC. Click http://sbi-kyc-update.xyz to verify immedtly or acct blocked permanently.,1,Phishing,Hard,Phishing
+244,Sunita aunty sent photos from yesterday's wedding function on group.,0,None,Easy,Family Conversation
+245,"ALERT: Unrecognized transaction of Rs. 49,999 detected on your card. If not done by you, cancel immedtly at http://cancel-txn-alert.online/sbi",1,Phishing,Hard,Phishing
+246,Your Zomato order is being prepared by restaurant. Delivery executive Ananya assigned.,0,None,Easy,Food Delivery
+247,Order update: Your shipment from DMart is delayed due to weather. New delivery: 14-AUG.,0,None,Easy,Shopping Confirmation
+248,"Hey, reach venue on time. Party starts at 7:30 PM sharp.",0,None,Easy,Friends Chat
+249,🚨 URGENT NOTICE 🚨 CBI Digital Arrest Warning: A parcel containing illegal drugs and fake passports sent to Canada under your name was seized at Mumbai Customs. Stay on video call or get arrested.,1,Impersonation Scam,Hard,Impersonation Scam
+250,Billing receipt: Rs. 500 received at Apollo Hospital OPD Billing desk. Receipt #9098.,0,None,Medium,Hospital Reminder
+251,"Dear customer Dear Customer, your NetBanking access is disabled. Update PAN card urgently at http://bit.ly/axisbank_verify to restore services. - Thanks",1,Phishing,Hard,Phishing
+252,Bhai URGENT: Your ICICI Bank account XX5703 is SUSPENDED due to unupdated KYC. Click http://icicibank-kyc-update.xyz to verify immediately or account blocked permanently. Jaldi karo!,1,Phishing,Hard,Phishing
+253,Bhai Your Netflix account billing failed. Update credit card details now at http://netflix-payment-fix.top to avoid account suspension. Jaldi karo!,1,Phishing,Medium,Phishing
+254,"Dear Patient, your follow-up checkup with Dr. Gupta is confirmed for 12-AUG at 4:30 PM.",0,None,Easy,Hospital Reminder
+255,"congratulations! your mobile number won rs. 25,00,000 in kbc lucky draw! pay processing fee of rs. 5,500 to upi id kbcwin@upi to release cheque.",1,Prize Scam,Easy,Prize Scam
+256,"Dear customer Bank Alert: Verification code sent for debit of Rs 45,000. Read OTP to official to CANCEL transaction. - Thanks",1,OTP Scam,Hard,OTP Scam
+257,Transaction successful! Rs. 4200 transferred to Deepak A/C XX7371. Ref: 72732043. - Punjab National Bank,0,None,Medium,Bank Notification (Legitimate)
+258,"⚠️ SECURITY ALERT ⚠️ Rs. 10,000 pending cash prize credited! Open PhonePe app and enter your UPI PIN to receive money in bank account immediately.",1,UPI Fraud,Hard,UPI Fraud
+259,"Punjab National Bank: Security alert - Successful login recorded on Web Portal at 19-JUL. If suspicious, lock netbanking on official app.",0,None,Hard,Bank Notification (Legitimate)
+260,"Grandma help me please!! I met with bad car accident in Bengaluru. Police arrested me. Transfer Rs 50,000 urgently to GPay 9123456789 before jail. Don't tell Mom!",1,Emergency Scam,Hard,Emergency Scam
+261,"Bhai I accidentally transferred Rs 8,500 to your GPay number! Check screenshot. Kindly refund money to 9876543210 immedtly God will bless you.",1,Wrong Transfer Scam,Hard,Wrong Transfer Scam
+262,172792 is your secret OTP for login to HDFC Bank Internet Banking. Valid for 5 mins. NEVER share OTP with anyone.,0,None,Hard,Bank Notification (Legitimate)
+263,"UNCLE JI, RAHUL IS STUCK AT POLICE STATION CHECKPOINT. POLICE TAKING RS 15,000 FINE. SEND MONEY QUICKLY TO GPAY 9988776655 TO SAVE HIM.",1,Emergency Scam,Hard,Emergency Scam
+264,Your MakeMyTrip order #402-82845 is confirmed. Delivery by tomorrow 5 PM.,0,None,Easy,Shopping Confirmation
+265,"Alert: Your Punjab National Bank credit card ending XX8633 was used for Rs. 12500 at BigBasket. If not done by you, report to bank.",0,None,Hard,Bank Notification (Legitimate)
+266,"Dear Patient, your follow-up checkup with Dr. Mehta is confirmed for 22-AUG at 4:30 PM.",0,None,Easy,Hospital Reminder
+267,"Bhai CRITICAL: Your SBI rewards points worth Rs. 9,850 are expiring today! Redeem cash directly to bank account at http://sbi-reward-points.info Jaldi karo!",1,Phishing,Medium,Phishing
+268,Out for delivery: Shipment #38534 from MakeMyTrip. Agent: Ramesh (9887736262). Share OTP 9883 ONLY upon delivery.,0,None,Hard,Shopping Confirmation
+269,"INCOME TAX REFUND ALERT: RS. 15,400 APPROVED FOR YOUR A/C! CLAIM REFUND INSTANTLY BY ENTERING BANK DETAILS AT HTTP://INCOMETAX-REFUND-PORTAL.TECH",1,Phishing,Hard,Phishing
+270,"Alert: Your HDFC Bank credit card ending XX8541 was used for Rs. 4200 at Swiggy. If not done by you, report to bank.",0,None,Hard,Bank Notification (Legitimate)
+271,Billing receipt: Rs. 1200 received at Fortis Healthcare OPD Billing desk. Receipt #6912.,0,None,Medium,Hospital Reminder
+272,Billing receipt: Rs. 2500 received at Max Super Speciality OPD Billing desk. Receipt #4824.,0,None,Medium,Hospital Reminder
+273,Reminder: Your appointment with Dr. Kulkarni at AIIMS is scheduled for tomorrow at 11:00 AM. Bring past reports.,0,None,Easy,Hospital Reminder
+274,🚨 URGENT NOTICE 🚨 Aadhaar Update Required: Your Aadhaar card #XXXX-3953 will be deactivated tonight. Complete online KYC at http://uidai-kyc-fix.site,1,Phishing,Hard,Phishing
+275,Your Amazon account is locked due to suspicious activity. Verify identity here: http://amazon-security-login.vip/verify,1,Phishing,Medium,Phishing
+276,"I have sent Rs. 15,000 to your GPay. Plz scan this QR code and type your 6-digit PIN to collect the payment.",1,UPI Fraud,Hard,UPI Fraud
+277,"customs department alert: international courier parcel for you held at delhi airport. pay clearance duty rs. 18,500 to customs a/c 9910291029.",1,Impersonation Scam,Hard,Impersonation Scam
+278,"Bhai Sir I mistakenly sent Rs 12,000 to your PhonePe account instead of my sister! Please be kind and transfer back Rs 12,000 to my UPI ID refund@ybl urgently. Jaldi karo!",1,Wrong Transfer Scam,Hard,Wrong Transfer Scam
+279,"BHAI I ACCIDENTALLY TRANSFERRED RS 8,500 TO YOUR GPAY NUMBER! CHECK SCREENSHOT. KINDLY REFUND MONEY TO 9876543210 IMMEDIATELY GOD WILL BLESS YOU.",1,Wrong Transfer Scam,Hard,Wrong Transfer Scam
+280,Transaction successful! Rs. 500 transferred to Rahul A/C XX5349. Ref: 56397338. - HDFC Bank,0,None,Medium,Bank Notification (Legitimate)
+281,"alert: unrecognized transaction of rs. 49,999 detected on your card. if not done by you, cancel immediately at http://cancel-txn-alert.online/sbi",1,Phishing,Hard,Phishing
+282,"Dear Patient, your follow-up checkup with Dr. Rao is confirmed for 25-AUG at 4:30 PM.",0,None,Easy,Hospital Reminder
+283,Dear customer Electricity Officer Notice: Your electricity power connection will be DISCONNECTED tonight at 9:30 PM due to unpaid bill. Call Officer Sharma at 9876500000 immediately. - Thanks,1,Impersonation Scam,Hard,Impersonation Scam
+284,Reminder: Your appointment with Dr. Mehta at Manipal Hospital is scheduled for tomorrow at 11:00 AM. Bring past reports.,0,None,Easy,Hospital Reminder
+285,"Alert: Your ICICI Bank credit card ending XX6067 was used for Rs. 12500 at MakeMyTrip. If not done by you, report to bank.",0,None,Hard,Bank Notification (Legitimate)
+286,"🚨 URGENT NOTICE 🚨 Dear SBI user, your reward points Rs 5,000 are processing. Please tell the OTP received on SMS to agent on line to confirm credit.",1,OTP Scam,Hard,OTP Scam
+287,YOU HAVE WON 1 CRORE IN INTERNATIONAL LOTTERY!! CONTACT MANAGER RANA PRATAP ON WHATSAPP +91-9876543210 TO CLAIM CASH PRIZE.,1,Prize Scam,Easy,Prize Scam
+288,Dear customer YOU HAVE WON 1 CRORE IN INTERNATIONAL LOTTERY!! Contact Manager Rana Pratap on WhatsApp +91-9876543210 to claim cash prize. - Thanks,1,Prize Scam,Easy,Prize Scam
+289,"Hello Sir, calling from Punjab National Bank Head Office. Your ATM card is blocked. Tell me 6-digit OTP sent to your mobile right now to unblock.",1,OTP Scam,Hard,OTP Scam
+290,"🚨 URGENT NOTICE 🚨 URGENT NOTICE: Rs. 25,000 wrong credit done into your bank account. Refund money to original sender immediately or face cybercrime police FIR.",1,Wrong Transfer Scam,Hard,Wrong Transfer Scam
+291,"bank alert: verification code sent for debit of rs 45,000. read otp to official to cancel transaction.",1,OTP Scam,Hard,OTP Scam
+292,⚠️ SECURITY ALERT ⚠️ Olx Buyer: Sir I sent Rs 5000 advance for your furniture. Accept UPI collect request on PhonePe to get money into your account.,1,UPI Fraud,Hard,UPI Fraud
+293,WhatsApp Verification Code: 105447. Do NOT share this code with anyone. (Scammer caller pretends to be customer support asking for code),1,OTP Scam,Medium,OTP Scam
+294,"URGENT: Your son Arjun suffered severe head injury and admitted in emergency ICU. Hospital demands Rs. 40,000 immediate deposit. Transfer to doctor UPI dr.mehta@okaxis",1,Emergency Scam,Hard,Emergency Scam
+295,Rs. 180 paid for Swiggy order via UPI. Transaction ID: TXN208618.,0,None,Medium,Food Delivery
+296,"Dear Patient, your follow-up checkup with Dr. Gupta is confirmed for 20-AUG at 4:30 PM.",0,None,Easy,Hospital Reminder
+297,"bhai i accidentally transferred rs 8,500 to your gpay number! check screenshot. kindly refund money to 9876543210 immediately god will bless you.",1,Wrong Transfer Scam,Hard,Wrong Transfer Scam
+298,WhatsApp Verification Code: 979727. Do NOT share this code with anyone. (Scammer caller pretends to be customer support asking for code),1,OTP Scam,Medium,OTP Scam
+299,Bhai WhatsApp Verification Code: 229221. Do NOT share this code with anyone. (Scammer caller pretends to be customer support asking for code) Jaldi karo!,1,OTP Scam,Medium,OTP Scam
+300,"rs. 10,000 pending cash prize credited! open phonepe app and enter your upi pin to receive money in bank account immediately.",1,UPI Fraud,Hard,UPI Fraud
+301,Dear customer Lucky Winner Alert: Congratulations! You won iPhone 15 Pro. Pay shipping fee Rs. 999 to claim gift: http://claim-iphone.xyz - Thanks,1,Prize Scam,Medium,Prize Scam
+302,"Dear Patient, your follow-up checkup with Dr. Sharma is confirmed for 14-AUG at 4:30 PM.",0,None,Easy,Hospital Reminder
+303,OLX BUYER: SIR I SENT RS 5000 ADVANCE FOR YOUR FURNITURE. ACCEPT UPI COLLECT REQUEST ON PHONEPE TO GET MONEY INTO YOUR ACCOUNT.,1,UPI Fraud,Hard,UPI Fraud
+304,Billing receipt: Rs. 1200 received at Apollo Hospital OPD Billing desk. Receipt #8136.,0,None,Medium,Hospital Reminder
+305,"Alert: Your Axis Bank credit card ending XX1090 was used for Rs. 500 at Uber. If not done by you, report to bank.",0,None,Hard,Bank Notification (Legitimate)
+306,Reminder: Your appointment with Dr. Gupta at Max Super Speciality is scheduled for tomorrow at 11:00 AM. Bring past reports.,0,None,Easy,Hospital Reminder
+307,"SIR I MISTAKENLY SENT RS 12,000 TO YOUR PHONEPE ACCOUNT INSTEAD OF MY SISTER! PLEASE BE KIND AND TRANSFER BACK RS 12,000 TO MY UPI ID REFUND@YBL URGENTLY.",1,Wrong Transfer Scam,Hard,Wrong Transfer Scam
+308,Lab report ready: Your Blood Test results from AIIMS are available on patient portal.,0,None,Medium,Hospital Reminder
+309,"Alert: Your SBI credit card ending XX5533 was used for Rs. 500 at Myntra. If not done by you, report to bank.",0,None,Hard,Bank Notification (Legitimate)
+310,Rs. 4200 debited from A/C XX3938 on 26-JUL at Myntra. Bal: Rs. 68964. - HDFC Bank,0,None,Hard,Bank Notification (Legitimate)
+311,"you received a money transfer of rs 25,000 from government subsidy! click here to accept payment in gpay: http://gpay-claim.com/pay",1,UPI Fraud,Hard,UPI Fraud
+312,Billing receipt: Rs. 500 received at Manipal Hospital OPD Billing desk. Receipt #8242.,0,None,Medium,Hospital Reminder
+313,you have won 1 crore in international lottery!! contact manager rana pratap on whatsapp +91-9876543210 to claim cash prize.,1,Prize Scam,Easy,Prize Scam
+314,"⚠️ SECURITY ALERT ⚠️ URGENT: Your son Rajesh suffered severe head injury and admitted in emergency ICU. Hospital demands Rs. 40,000 immediate deposit. Transfer to doctor UPI dr.mehta@okaxis",1,Emergency Scam,Hard,Emergency Scam
+315,Rs. 500 debited from A/C XX8144 on 26-JUL at DMart. Bal: Rs. 83146. - ICICI Bank,0,None,Hard,Bank Notification (Legitimate)
+316,🚨 URGENT NOTICE 🚨 Your Netflix account billing failed. Update credit card details now at http://netflix-payment-fix.top to avoid account suspension.,1,Phishing,Medium,Phishing
+317,"Dear SBI user, your reward points Rs 5,000 are processing. Plz tell the OTP received on SMS to agent on line to confirm credit.",1,OTP Scam,Hard,OTP Scam
+318,Rs. 180 paid for Zomato order via UPI. Transaction ID: TXN690341.,0,None,Medium,Food Delivery
+319,"DEAR SBI USER, YOUR REWARD POINTS RS 5,000 ARE PROCESSING. PLEASE TELL THE OTP RECEIVED ON SMS TO AGENT ON LINE TO CONFIRM CREDIT.",1,OTP Scam,Hard,OTP Scam
+320,Bhai FedEx Courier Alert: Package #FDX9921 contains illegal substances. Call Police Sub-Inspector Verma at 9810291029 to avoid warrant. Jaldi karo!,1,Impersonation Scam,Hard,Impersonation Scam
+321,"ICICI Bank: Security alert - Successful login recorded on Web Portal at 27-JUL. If suspicious, lock netbanking on official app.",0,None,Hard,Bank Notification (Legitimate)
+322,⚠️ SECURITY ALERT ⚠️ WhatsApp Verification Code: 136332. Do NOT share this code with anyone. (Scammer caller pretends to be customer support asking for code),1,OTP Scam,Medium,OTP Scam
+323,Your refund of Rs. 2499 for order #36062 has been processed back to your original payment method. - Amazon,0,None,Hard,Shopping Confirmation
+324,"Bhai Uncle Ji, Rahul is stuck at police station checkpoint. Police taking Rs 15,000 fine. Send money quickly to GPay 9988776655 to save him. Jaldi karo!",1,Emergency Scam,Hard,Emergency Scam
+325,Your refund of Rs. 2499 for order #99192 has been processed back to your original payment method. - Swiggy,0,None,Hard,Shopping Confirmation
+326,"Dear customer Rs. 10,000 pending cash prize credited! Open PhonePe app and enter your UPI PIN to receive money in bank account immediately. - Thanks",1,UPI Fraud,Hard,UPI Fraud
+327,Item dispatched: Order #71993 has left seller facility. Track live status on BigBasket app.,0,None,Medium,Shopping Confirmation
+328,Billing receipt: Rs. 2500 received at AIIMS OPD Billing desk. Receipt #8213.,0,None,Medium,Hospital Reminder
+329,Billing receipt: Rs. 500 received at Fortis Healthcare OPD Billing desk. Receipt #9042.,0,None,Medium,Hospital Reminder
+330,"DEAR CUSTOMER, YOU WON A BRAND NEW TATA NEXON SUV IN SHOPPING SCHEME! CLAIM CAR BY PAYING RS. 12,000 RTO TAX TO GPAY 9812049182.",1,Prize Scam,Easy,Prize Scam
+331,Reminder: Your appointment with Dr. Gupta at Apollo Hospital is scheduled for tomorrow at 11:00 AM. Bring past reports.,0,None,Easy,Hospital Reminder
+332,"Hi Papa, I paid the internet bill online. No need to go to store.",0,None,Medium,Family Conversation
+333,"Hey Ramesh, long time no see! How is health now?",0,None,Easy,Friends Chat
+334,"Hi Uncle, dinner is ready. Please come downstairs.",0,None,Easy,Family Conversation
+335,Billing receipt: Rs. 500 received at Apollo Hospital OPD Billing desk. Receipt #4130.,0,None,Medium,Hospital Reminder
+336,Rs. 1500 credited to A/C XX7275 on 3-JUL by UPI/IMPS. Bal: Rs. 43043. - Punjab National Bank,0,None,Hard,Bank Notification (Legitimate)
+337,Bhai Customer Support: We are updating your SIM card to 5G network. Please read out the 6-digit verification code you just received. Jaldi karo!,1,OTP Scam,Hard,OTP Scam
+338,"Dear customer CONGRATULATIONS! Your mobile number won Rs. 25,00,000 in KBC Lucky Draw! Pay processing fee of Rs. 5,500 to UPI ID kbcwin@upi to release cheque. - Thanks",1,Prize Scam,Easy,Prize Scam
+339,Billing receipt: Rs. 2500 received at Manipal Hospital OPD Billing desk. Receipt #9431.,0,None,Medium,Hospital Reminder
+340,Order update: Your shipment from Uber is delayed due to weather. New delivery: 14-AUG.,0,None,Easy,Shopping Confirmation
+341,Your refund of Rs. 299 for order #19116 has been processed back to your original payment method. - Flipkart,0,None,Hard,Shopping Confirmation
+342,Billing receipt: Rs. 1200 received at AIIMS OPD Billing desk. Receipt #7730.,0,None,Medium,Hospital Reminder
+343,"Dear customer ALERT: Unrecognized transaction of Rs. 49,999 detected on your card. If not done by you, cancel immediately at http://cancel-txn-alert.online/sbi - Thanks",1,Phishing,Hard,Phishing
+344,Bhai Electricity Officer Notice: Your electricity power connection will be DISCONNECTED tonight at 9:30 PM due to unpaid bill. Call Officer Sharma at 9876500000 immediately. Jaldi karo!,1,Impersonation Scam,Hard,Impersonation Scam
+345,Reminder: Your appointment with Dr. Gupta at Fortis Healthcare is scheduled for tomorrow at 11:00 AM. Bring past reports.,0,None,Easy,Hospital Reminder
+346,Out for delivery: Shipment #39256 from Amazon. Agent: Sunita (9823756669). Share OTP 9935 ONLY upon delivery.,0,None,Hard,Shopping Confirmation
+347,"Dear customer Hello Sir, calling from Punjab National Bank Head Office. Your ATM card is blocked. Tell me 6-digit OTP sent to your mobile right now to unblock. - Thanks",1,OTP Scam,Hard,OTP Scam
+348,"Bhai Customs Department Alert: International courier parcel for you held at Delhi Airport. Pay clearance duty Rs. 18,500 to Customs A/C 9910291029. Jaldi karo!",1,Impersonation Scam,Hard,Impersonation Scam
+349,Reminder: Your appointment with Dr. Verma at Max Super Speciality is scheduled for tomorrow at 11:00 AM. Bring past reports.,0,None,Easy,Hospital Reminder
+350,WhatsApp Verification Code: 914571. Do NOT share this code with anyone. (Scammer caller pretends to be customer support asking for code),1,OTP Scam,Medium,OTP Scam
+351,"CONGRATULATIONS! Your mobile number won Rs. 25,00,000 in KBC Lucky Draw! Pay processing fee of Rs. 5,500 to UPI ID kbcwin@upi to release cheque.",1,Prize Scam,Easy,Prize Scam
+352,"CUSTOMS DEPARTMENT ALERT: INTERNATIONAL COURIER PARCEL FOR YOU HELD AT DELHI AIRPORT. PAY CLEARANCE DUTY RS. 18,500 TO CUSTOMS A/C 9910291029.",1,Impersonation Scam,Hard,Impersonation Scam
+353,"Mom ji, please send me the recipe for samosa on WhatsApp.",0,None,Easy,Family Conversation
+354,"URGENT NOTICE: RS. 25,000 WRONG CREDIT DONE INTO YOUR BANK ACCOUNT. REFUND MONEY TO ORIGINAL SENDER IMMEDIATELY OR FACE CYBERCRIME POLICE FIR.",1,Wrong Transfer Scam,Hard,Wrong Transfer Scam
+355,lucky winner alert: congratulations! you won iphone 15 pro. pay shipping fee rs. 999 to claim gift: http://claim-iphone.xyz,1,Prize Scam,Medium,Prize Scam
+356,Your refund of Rs. 299 for order #34356 has been processed back to your original payment method. - MakeMyTrip,0,None,Hard,Shopping Confirmation
+357,"Dear Patient, your follow-up checkup with Dr. Verma is confirmed for 17-AUG at 4:30 PM.",0,None,Easy,Hospital Reminder
+358,whatsapp verification code: 501312. do not share this code with anyone. (scammer caller pretends to be customer support asking for code),1,OTP Scam,Medium,OTP Scam
+359,Lab report ready: Your Blood Test results from Manipal Hospital are available on patient portal.,0,None,Medium,Hospital Reminder
+360,Reminder: Your appointment with Dr. Kulkarni at Apollo Hospital is scheduled for tomorrow at 11:00 AM. Bring past reports.,0,None,Easy,Hospital Reminder
+361,Delivered! Package #8812-51104 handed over to customer. Thank you for shopping with MakeMyTrip.,0,None,Easy,Shopping Confirmation
+362,"Dear customer Paytm Cashback Offer! Tap link to collect Rs. 2,499 cash directly to Paytm Wallet: upi://pay?pa=paytmcash@upi&am=2499 - Thanks",1,UPI Fraud,Medium,UPI Fraud
+363,Billing receipt: Rs. 1200 received at Manipal Hospital OPD Billing desk. Receipt #9056.,0,None,Medium,Hospital Reminder
+364,Your Swiggy order #402-42325 is confirmed. Delivery by tomorrow 5 PM.,0,None,Easy,Shopping Confirmation
+365,Your Flipkart order #402-22156 is confirmed. Delivery by tomorrow 5 PM.,0,None,Easy,Shopping Confirmation
+366,Bhai sent you the location on Google Maps. See you soon!,0,None,Easy,Friends Chat
+367,"ALERT: UNRECOGNIZED TRANSACTION OF RS. 49,999 DETECTED ON YOUR CARD. IF NOT DONE BY YOU, CANCEL IMMEDIATELY AT HTTP://CANCEL-TXN-ALERT.ONLINE/SBI",1,Phishing,Hard,Phishing
+368,"Bhai Bhai I accidentally transferred Rs 8,500 to your GPay number! Check screenshot. Kindly refund money to 9876543210 immediately God will bless you. Jaldi karo!",1,Wrong Transfer Scam,Hard,Wrong Transfer Scam
+369,Reminder: Your appointment with Dr. Mehta at Max Super Speciality is scheduled for tomorrow at 11:00 AM. Bring past reports.,0,None,Easy,Hospital Reminder
+370,"Bhai I have sent Rs. 15,000 to your GPay. Please scan this QR code and type your 6-digit PIN to collect the payment. Jaldi karo!",1,UPI Fraud,Hard,UPI Fraud
+371,"Sneha ji, please send me the recipe for samosa on WhatsApp.",0,None,Easy,Family Conversation
+372,Dear customer Your Amazon account is locked due to suspicious activity. Verify identity here: http://amazon-security-login.vip/verify - Thanks,1,Phishing,Medium,Phishing
+373,Billing receipt: Rs. 1200 received at Manipal Hospital OPD Billing desk. Receipt #5781.,0,None,Medium,Hospital Reminder
+374,"urgent: your son vikram suffered severe head injury and admitted in emergency icu. hospital demands rs. 40,000 immediate deposit. transfer to doctor upi dr.mehta@okaxis",1,Emergency Scam,Hard,Emergency Scam
+375,⚠️ SECURITY ALERT ⚠️ TRAI Final Warning: Your mobile SIM number will be blocked within 2 hours due to illegal spam calls. Press 1 to speak with Telecom Officer.,1,Impersonation Scam,Medium,Impersonation Scam
+376,Reminder: Your appointment with Dr. Mehta at Apollo Hospital is scheduled for tomorrow at 11:00 AM. Bring past reports.,0,None,Easy,Hospital Reminder
+377,Aadhaar Update Required: Your Aadhaar card #XXXX-2350 will be deactivated tonight. Complete online KYC at http://uidai-kyc-fix.site,1,Phishing,Hard,Phishing
+378,"Dear Customer, monthly statement for your Axis Bank A/C XX6198 for July 2026 is generated. Check netbanking portal.",0,None,Medium,Bank Notification (Legitimate)
+379,Out for delivery: Shipment #86484 from Swiggy. Agent: Rajesh (9858586340). Share OTP 4593 ONLY upon delivery.,0,None,Hard,Shopping Confirmation
+380,Rs. 1500 credited to A/C XX7790 on 16-JUL by UPI/IMPS. Bal: Rs. 65328. - Axis Bank,0,None,Hard,Bank Notification (Legitimate)
+381,Rs. 4200 credited to A/C XX2146 on 22-JUL by UPI/IMPS. Bal: Rs. 56145. - ICICI Bank,0,None,Hard,Bank Notification (Legitimate)
+382,"🚨 URGENT NOTICE 🚨 URGENT: Your son Ananya suffered severe head injury and admitted in emergency ICU. Hospital demands Rs. 40,000 immediate deposit. Transfer to doctor UPI dr.mehta@okaxis",1,Emergency Scam,Hard,Emergency Scam
+383,Rohan called. He said he will visit us this Sunday for lunch.,0,None,Easy,Family Conversation
+384,"URGENT: Your son Sunita suffered severe head injury and admitted in emergency ICU. Hospital demands Rs. 40,000 immediate deposit. Transfer to doctor UPI dr.mehta@okaxis",1,Emergency Scam,Hard,Emergency Scam
+385,"🚨 URGENT NOTICE 🚨 Hello Sir, calling from Axis Bank Head Office. Your ATM card is blocked. Tell me 6-digit OTP sent to your mobile right now to unblock.",1,OTP Scam,Hard,OTP Scam
+386,Item dispatched: Order #24371 has left seller facility. Track live status on Swiggy app.,0,None,Medium,Shopping Confirmation
+387,WhatsApp Verification Code: 912085. Do NOT share this code with anyone. (Scammer caller pretends to be customer support asking for code),1,OTP Scam,Medium,OTP Scam
+388,"Dad, check your WhatsApp. Sent you the train ticket PDF.",0,None,Easy,Family Conversation
+389,Lab report ready: Your Blood Test results from Apollo Hospital are available on patient portal.,0,None,Medium,Hospital Reminder
+390,Your Amazon order #402-93810 is confirmed. Delivery by tomorrow 5 PM.,0,None,Easy,Shopping Confirmation
+391,"Sir I mistakenly sent Rs 12,000 to your PhonePe account instead of my sister! Please be kind and transfer back Rs 12,000 to my UPI ID refund@ybl urgently.",1,Wrong Transfer Scam,Hard,Wrong Transfer Scam
+392,Bhai URGENT: Your ICICI Bank account XX5764 is SUSPENDED due to unupdated KYC. Click http://icicibank-kyc-update.xyz to verify immediately or account blocked permanently. Jaldi karo!,1,Phishing,Hard,Phishing
+393,"Dear customer Dear SBI user, your reward points Rs 5,000 are processing. Please tell the OTP received on SMS to agent on line to confirm credit. - Thanks",1,OTP Scam,Hard,OTP Scam
+394,Reminder: Your appointment with Dr. Gupta at Manipal Hospital is scheduled for tomorrow at 11:00 AM. Bring past reports.,0,None,Easy,Hospital Reminder
+395,"Customs Department Alert: International courier parcel for you held at Delhi Airport. Pay clearance duty Rs. 18,500 to Customs A/C 9910291029.",1,Impersonation Scam,Hard,Impersonation Scam
+396,⚠️ SECURITY ALERT ⚠️ Lucky Winner Alert: Congratulations! You won iPhone 15 Pro. Pay shipping fee Rs. 999 to claim gift: http://claim-iphone.xyz,1,Prize Scam,Medium,Prize Scam
+397,urgent: your punjab national bank account xx3688 is suspended due to unupdated kyc. click http://punjabnationalbank-kyc-update.xyz to verify immediately or account blocked permanently.,1,Phishing,Hard,Phishing
+398,YOU HAVE WON 1 CRORE IN INTERNATIONAL LOTTERY!! Contact Manager Rana Pratap on WhatsApp +91-9876543210 to claim cash prize.,1,Prize Scam,Easy,Prize Scam
+399,"Dear Patient, your follow-up checkup with Dr. Gupta is confirmed for 14-AUG at 4:30 PM.",0,None,Easy,Hospital Reminder
+400,"Dear Patient, your follow-up checkup with Dr. Verma is confirmed for 22-AUG at 4:30 PM.",0,None,Easy,Hospital Reminder
+401,Reminder: Your appointment with Dr. Sharma at Manipal Hospital is scheduled for tomorrow at 11:00 AM. Bring past reports.,0,None,Easy,Hospital Reminder
+402,"Dear customer Grandma help me please!! I met with bad car accident in Ahmedabad. Police arrested me. Transfer Rs 50,000 urgently to GPay 9123456789 before jail. Don't tell Mom! - Thanks",1,Emergency Scam,Hard,Emergency Scam
+403,"DEAR CUSTOMER, YOUR NETBANKING ACCESS IS DISABLED. UPDATE PAN CARD URGENTLY AT HTTP://BIT.LY/ICICIBANK_VERIFY TO RESTORE SERVICES.",1,Phishing,Hard,Phishing
+404,"⚠️ SECURITY ALERT ⚠️ Customs Department Alert: International courier parcel for you held at Delhi Airport. Pay clearance duty Rs. 18,500 to Customs A/C 9910291029.",1,Impersonation Scam,Hard,Impersonation Scam
+405,"🚨 URGENT NOTICE 🚨 Grandma help me please!! I met with bad car accident in Chennai. Police arrested me. Transfer Rs 50,000 urgently to GPay 9123456789 before jail. Don't tell Mom!",1,Emergency Scam,Hard,Emergency Scam
+406,"Dear customer Grandma help me please!! I met with bad car accident in Kolkata. Police arrested me. Transfer Rs 50,000 urgently to GPay 9123456789 before jail. Don't tell Mom! - Thanks",1,Emergency Scam,Hard,Emergency Scam
+407,"grandma help me please!! i met with bad car accident in chennai. police arrested me. transfer rs 50,000 urgently to gpay 9123456789 before jail. don't tell mom!",1,Emergency Scam,Hard,Emergency Scam
+408,"Paytm Cashback Offer! Tap link to collect Rs. 2,499 cash directly to Paytm Wallet: upi://pay?pa=paytmcash@upi&am=2499",1,UPI Fraud,Medium,UPI Fraud
+409,"Dear customer URGENT: Your son Sanjay suffered severe head injury and admitted in emergency ICU. Hospital demands Rs. 40,000 immediate deposit. Transfer to doctor UPI dr.mehta@okaxis - Thanks",1,Emergency Scam,Hard,Emergency Scam
+410,"Dear Patient, your follow-up checkup with Dr. Mehta is confirmed for 24-AUG at 4:30 PM.",0,None,Easy,Hospital Reminder
+411,Billing receipt: Rs. 2500 received at Apollo Hospital OPD Billing desk. Receipt #8102.,0,None,Medium,Hospital Reminder
+412,Item dispatched: Order #38657 has left seller facility. Track live status on Amazon app.,0,None,Medium,Shopping Confirmation
+413,"Dear Patient, your follow-up checkup with Dr. Gupta is confirmed for 23-AUG at 4:30 PM.",0,None,Easy,Hospital Reminder
+414,WhatsApp Verification Code: 703853. Do NOT share this code with anyone. (Scammer caller pretends to be customer support asking for code),1,OTP Scam,Medium,OTP Scam
+415,Reminder: Your appointment with Dr. Kulkarni at Fortis Healthcare is scheduled for tomorrow at 11:00 AM. Bring past reports.,0,None,Easy,Hospital Reminder
+416,🚨 URGENT NOTICE 🚨 TRAI Final Warning: Your mobile SIM number will be blocked within 2 hours due to illegal spam calls. Press 1 to speak with Telecom Officer.,1,Impersonation Scam,Medium,Impersonation Scam
+417,"🚨 URGENT NOTICE 🚨 You received a money transfer of Rs 25,000 from Government Subsidy! Click here to accept payment in GPay: http://gpay-claim.com/pay",1,UPI Fraud,Hard,UPI Fraud
+418,OTP for your Zomato delivery is 5915. Please share only with delivery executive upon receiving food.,0,None,Hard,Food Delivery
+419,Order update: Your shipment from Flipkart is delayed due to weather. New delivery: 14-AUG.,0,None,Easy,Shopping Confirmation
+420,"income tax refund alert: rs. 15,400 approved for your a/c! claim refund instantly by entering bank details at http://incometax-refund-portal.tech",1,Phishing,Hard,Phishing
+421,"Beta, don't forget to take your blood pressure medicine after lunch.",0,None,Easy,Family Conversation
+422,"Dear customer I have sent Rs. 15,000 to your GPay. Please scan this QR code and type your 6-digit PIN to collect the payment. - Thanks",1,UPI Fraud,Hard,UPI Fraud
+423,"Bhai Papa, my wallet and phone were stolen during train journey. I am using stranger phone. Send Rs 10,000 to this UPI ID urgently: 9876500000@ybl Jaldi karo!",1,Emergency Scam,Hard,Emergency Scam
+424,Delivered! Package #8812-26361 handed over to customer. Thank you for shopping with Flipkart.,0,None,Easy,Shopping Confirmation
+425,"⚠️ SECURITY ALERT ⚠️ Papa, my wallet and phone were stolen during train journey. I am using stranger phone. Send Rs 10,000 to this UPI ID urgently: 9876500000@ybl",1,Emergency Scam,Hard,Emergency Scam
+426,Return pickup scheduled for tomorrow between 10 AM - 2 PM for order #18392. Keep package ready.,0,None,Medium,Shopping Confirmation
+427,Billing receipt: Rs. 500 received at Max Super Speciality OPD Billing desk. Receipt #2169.,0,None,Medium,Hospital Reminder
+428,"Arjun, can you share the notes from yesterday's meeting?",0,None,Medium,Friends Chat
+429,"CRITICAL: YOUR SBI REWARDS POINTS WORTH RS. 9,850 ARE EXPIRING TODAY! REDEEM CASH DIRECTLY TO BANK ACCOUNT AT HTTP://SBI-REWARD-POINTS.INFO",1,Phishing,Medium,Phishing
+430,urgent: your kotak mahindra account xx6629 is suspended due to unupdated kyc. click http://kotakmahindra-kyc-update.xyz to verify immediately or account blocked permanently.,1,Phishing,Hard,Phishing
+431,Dear customer Customer Support: We are updating your SIM card to 5G network. Please read out the 6-digit verification code you just received. - Thanks,1,OTP Scam,Hard,OTP Scam
+432,Delivered! Package #8812-82132 handed over to customer. Thank you for shopping with Uber.,0,None,Easy,Shopping Confirmation
+433,"paytm cashback offer! tap link to collect rs. 2,499 cash directly to paytm wallet: upi://pay?pa=paytmcash@upi&am=2499",1,UPI Fraud,Medium,UPI Fraud
+434,"critical: your sbi rewards points worth rs. 9,850 are expiring today! redeem cash directly to bank account at http://sbi-reward-points.info",1,Phishing,Medium,Phishing
+435,Return pickup scheduled for tomorrow between 10 AM - 2 PM for order #47930. Keep package ready.,0,None,Medium,Shopping Confirmation
+436,"Dear customer Papa, my wallet and phone were stolen during train journey. I am using stranger phone. Send Rs 10,000 to this UPI ID urgently: 9876500000@ybl - Thanks",1,Emergency Scam,Hard,Emergency Scam
+437,"🚨 URGENT NOTICE 🚨 Paytm Cashback Offer! Tap link to collect Rs. 2,499 cash directly to Paytm Wallet: upi://pay?pa=paytmcash@upi&am=2499",1,UPI Fraud,Medium,UPI Fraud
+438,Reminder: Your appointment with Dr. Rao at AIIMS is scheduled for tomorrow at 11:00 AM. Bring past reports.,0,None,Easy,Hospital Reminder
+439,We are at doctor clinic right now. Will take around 45 mins more.,0,None,Medium,Family Conversation
+440,"HELLO SIR, CALLING FROM SBI HEAD OFFICE. YOUR ATM CARD IS BLOCKED. TELL ME 6-DIGIT OTP SENT TO YOUR MOBILE RIGHT NOW TO UNBLOCK.",1,OTP Scam,Hard,OTP Scam
+441,Order update: Your shipment from BigBasket is delayed due to weather. New delivery: 14-AUG.,0,None,Easy,Shopping Confirmation
+442,electricity officer notice: your electricity power connection will be disconnected tonight at 9:30 pm due to unpaid bill. call officer sharma at 9876500000 immediately.,1,Impersonation Scam,Hard,Impersonation Scam
+443,"Bhai Dear Customer, you won a brand new Tata Nexon SUV in Shopping Scheme! Claim car by paying Rs. 12,000 RTO tax to GPay 9812049182. Jaldi karo!",1,Prize Scam,Easy,Prize Scam
+444,"Dear Patient, your follow-up checkup with Dr. Rao is confirmed for 20-AUG at 4:30 PM.",0,None,Easy,Hospital Reminder
+445,"Hello Sir, calling from SBI Head Office. Your ATM card is blocked. Tell me 6-digit OTP sent to your mobile right now to unblock.",1,OTP Scam,Hard,OTP Scam
+446,"Dear customer Dear Customer, you won a brand new Tata Nexon SUV in Shopping Scheme! Claim car by paying Rs. 12,000 RTO tax to GPay 9812049182. - Thanks",1,Prize Scam,Easy,Prize Scam
+447,Rs. 1500 debited from A/C XX4262 on 2-JUL at Flipkart. Bal: Rs. 18201. - Axis Bank,0,None,Hard,Bank Notification (Legitimate)
+448,"Rs. 10,000 pending cash prize credited! Open PhonePe app and enter your UPI PIN to receive money in bank account immediately.",1,UPI Fraud,Hard,UPI Fraud
+449,🚨 URGENT NOTICE 🚨 Olx Buyer: Sir I sent Rs 5000 advance for your furniture. Accept UPI collect request on PhonePe to get money into your account.,1,UPI Fraud,Hard,UPI Fraud
+450,Electricity Officer Notice: Your electricity power connection will be DISCONNECTED tonight at 9:30 PM due to unpaid bill. Call Officer Sharma at 9876500000 immedtly.,1,Impersonation Scam,Hard,Impersonation Scam
+451,Reminder: Your appointment with Dr. Verma at AIIMS is scheduled for tomorrow at 11:00 AM. Bring past reports.,0,None,Easy,Hospital Reminder
+452,Your Zomato order #402-58520 is confirmed. Delivery by tomorrow 5 PM.,0,None,Easy,Shopping Confirmation
+453,"⚠️ SECURITY ALERT ⚠️ ALERT: Unrecognized transaction of Rs. 49,999 detected on your card. If not done by you, cancel immediately at http://cancel-txn-alert.online/sbi",1,Phishing,Hard,Phishing
+454,Item dispatched: Order #92397 has left seller facility. Track live status on Flipkart app.,0,None,Medium,Shopping Confirmation
+455,"You received a money transfer of Rs 25,000 from Government Subsidy! Click here to accept payment in GPay: http://gpay-claim.com/pay",1,UPI Fraud,Hard,UPI Fraud
+456,Reminder: Your appointment with Dr. Sharma at Fortis Healthcare is scheduled for tomorrow at 11:00 AM. Bring past reports.,0,None,Easy,Hospital Reminder
+457,Customer Support: We are updating your SIM card to 5G network. Please read out the 6-digit verification code you just received.,1,OTP Scam,Hard,OTP Scam
+458,Billing receipt: Rs. 1200 received at Fortis Healthcare OPD Billing desk. Receipt #2869.,0,None,Medium,Hospital Reminder
+459,"🚨 URGENT NOTICE 🚨 Income Tax Refund Alert: Rs. 15,400 approved for your A/C! Claim refund instantly by entering bank details at http://incometax-refund-portal.tech",1,Phishing,Hard,Phishing
+460,Reminder: Your appointment with Dr. Verma at Fortis Healthcare is scheduled for tomorrow at 11:00 AM. Bring past reports.,0,None,Easy,Hospital Reminder
+461,"Dear Patient, your follow-up checkup with Dr. Verma is confirmed for 10-AUG at 4:30 PM.",0,None,Easy,Hospital Reminder
+462,Your refund of Rs. 1200 for order #14207 has been processed back to your original payment method. - Zomato,0,None,Hard,Shopping Confirmation
+463,Out for delivery: Shipment #55082 from Flipkart. Agent: Kavita (9815831819). Share OTP 8527 ONLY upon delivery.,0,None,Hard,Shopping Confirmation
+464,Customer Support: We are updating your SIM card to 5G network. Plz read out the 6-digit verification code you just received.,1,OTP Scam,Hard,OTP Scam
+465,Reminder: Your appointment with Dr. Gupta at AIIMS is scheduled for tomorrow at 11:00 AM. Bring past reports.,0,None,Easy,Hospital Reminder
+466,⚠️ SECURITY ALERT ⚠️ Customer Support: We are updating your SIM card to 5G network. Please read out the 6-digit verification code you just received.,1,OTP Scam,Hard,OTP Scam
+467,"Dad ji, please send me the recipe for samosa on WhatsApp.",0,None,Easy,Family Conversation
+468,"🚨 URGENT NOTICE 🚨 Customs Department Alert: International courier parcel for you held at Delhi Airport. Pay clearance duty Rs. 18,500 to Customs A/C 9910291029.",1,Impersonation Scam,Hard,Impersonation Scam
+469,"⚠️ SECURITY ALERT ⚠️ Hello Sir, calling from SBI Head Office. Your ATM card is blocked. Tell me 6-digit OTP sent to your mobile right now to unblock.",1,OTP Scam,Hard,OTP Scam
+470,"Dear Patient, your follow-up checkup with Dr. Gupta is confirmed for 25-AUG at 4:30 PM.",0,None,Easy,Hospital Reminder
+471,⚠️ SECURITY ALERT ⚠️ YOU HAVE WON 1 CRORE IN INTERNATIONAL LOTTERY!! Contact Manager Rana Pratap on WhatsApp +91-9876543210 to claim cash prize.,1,Prize Scam,Easy,Prize Scam
+472,URGENT: Your Axis Bank acct XX3141 is SUSPENDED due to unupdated KYC. Click http://axisbank-kyc-update.xyz to verify immedtly or acct blocked permanently.,1,Phishing,Hard,Phishing
+473,"Dear Patient, your follow-up checkup with Dr. Kulkarni is confirmed for 12-AUG at 4:30 PM.",0,None,Easy,Hospital Reminder
+474,WhatsApp Verification Code: 588640. Do NOT share this code with anyone. (Scammer caller pretends to be customer support asking for code),1,OTP Scam,Medium,OTP Scam
+475,FedEx Courier Alert: Package #FDX9921 contains illegal substances. Call Police Sub-Inspector Verma at 9810291029 to avoid warrant.,1,Impersonation Scam,Hard,Impersonation Scam
+476,"Bhai Dear SBI user, your reward points Rs 5,000 are processing. Please tell the OTP received on SMS to agent on line to confirm credit. Jaldi karo!",1,OTP Scam,Hard,OTP Scam
+477,"🚨 URGENT NOTICE 🚨 Dear Customer, you won a brand new Tata Nexon SUV in Shopping Scheme! Claim car by paying Rs. 12,000 RTO tax to GPay 9812049182.",1,Prize Scam,Easy,Prize Scam
+478,"🚨 URGENT NOTICE 🚨 Sir I mistakenly sent Rs 12,000 to your PhonePe account instead of my sister! Please be kind and transfer back Rs 12,000 to my UPI ID refund@ybl urgently.",1,Wrong Transfer Scam,Hard,Wrong Transfer Scam
+479,"Dear customer Customs Department Alert: International courier parcel for you held at Delhi Airport. Pay clearance duty Rs. 18,500 to Customs A/C 9910291029. - Thanks",1,Impersonation Scam,Hard,Impersonation Scam
+480,Rs. 12500 credited to A/C XX4467 on 11-JUL by UPI/IMPS. Bal: Rs. 57840. - Kotak Mahindra,0,None,Hard,Bank Notification (Legitimate)
+481,884475 is your secret OTP for login to ICICI Bank Internet Banking. Valid for 5 mins. NEVER share OTP with anyone.,0,None,Hard,Bank Notification (Legitimate)
+482,132537 is your secret OTP for login to Kotak Mahindra Internet Banking. Valid for 5 mins. NEVER share OTP with anyone.,0,None,Hard,Bank Notification (Legitimate)
+483,"⚠️ SECURITY ALERT ⚠️ CRITICAL: Your SBI rewards points worth Rs. 9,850 are expiring today! Redeem cash directly to bank account at http://sbi-reward-points.info",1,Phishing,Medium,Phishing
+484,Item dispatched: Order #79615 has left seller facility. Track live status on MakeMyTrip app.,0,None,Medium,Shopping Confirmation
+485,"grandma help me please!! i met with bad car accident in bengaluru. police arrested me. transfer rs 50,000 urgently to gpay 9123456789 before jail. don't tell mom!",1,Emergency Scam,Hard,Emergency Scam
+486,Return pickup scheduled for tomorrow between 10 AM - 2 PM for order #71213. Keep package ready.,0,None,Medium,Shopping Confirmation
+487,Aadhaar Update Required: Your Aadhaar card #XXXX-7782 will be deactivated tonight. Complete online KYC at http://uidai-kyc-fix.site,1,Phishing,Hard,Phishing
+488,Bhai WhatsApp Verification Code: 701800. Do NOT share this code with anyone. (Scammer caller pretends to be customer support asking for code) Jaldi karo!,1,OTP Scam,Medium,OTP Scam
+489,"Dear Patient, your follow-up checkup with Dr. Sharma is confirmed for 23-AUG at 4:30 PM.",0,None,Easy,Hospital Reminder
+490,"papa, my wallet and phone were stolen during train journey. i am using stranger phone. send rs 10,000 to this upi id urgently: 9876500000@ybl",1,Emergency Scam,Hard,Emergency Scam
+491,Rs. 12500 credited to A/C XX2771 on 28-JUL by UPI/IMPS. Bal: Rs. 20075. - HDFC Bank,0,None,Hard,Bank Notification (Legitimate)
+492,"Dear customer Grandma help me please!! I met with bad car accident in Bengaluru. Police arrested me. Transfer Rs 50,000 urgently to GPay 9123456789 before jail. Don't tell Mom! - Thanks",1,Emergency Scam,Hard,Emergency Scam
+493,"Hi Dad, dinner is ready. Please come downstairs.",0,None,Easy,Family Conversation
+494,"Dear Patient, your follow-up checkup with Dr. Verma is confirmed for 18-AUG at 4:30 PM.",0,None,Easy,Hospital Reminder
+495,Item dispatched: Order #93748 has left seller facility. Track live status on Myntra app.,0,None,Medium,Shopping Confirmation
+496,Enjoy your meal! Order #888387 delivered successfully. Rate your experience on Zomato.,0,None,Easy,Food Delivery
+497,LUCKY WINNER ALERT: CONGRATULATIONS! YOU WON IPHONE 15 PRO. PAY SHIPPING FEE RS. 999 TO CLAIM GIFT: HTTP://CLAIM-IPHONE.XYZ,1,Prize Scam,Medium,Prize Scam
+498,"PAPA, MY WALLET AND PHONE WERE STOLEN DURING TRAIN JOURNEY. I AM USING STRANGER PHONE. SEND RS 10,000 TO THIS UPI ID URGENTLY: 9876500000@YBL",1,Emergency Scam,Hard,Emergency Scam
+499,"⚠️ SECURITY ALERT ⚠️ You received a money transfer of Rs 25,000 from Government Subsidy! Click here to accept payment in GPay: http://gpay-claim.com/pay",1,UPI Fraud,Hard,UPI Fraud
+500,Order update: Your shipment from MakeMyTrip is delayed due to weather. New delivery: 14-AUG.,0,None,Easy,Shopping Confirmation

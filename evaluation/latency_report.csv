@@ -1,0 +1,6 @@
+metric,value_ms
+Min Latency,797.99
+Max Latency,7944.88
+Average Latency,4194.883
+Median Latency,3913.2
+95th Percentile Latency,7881.889

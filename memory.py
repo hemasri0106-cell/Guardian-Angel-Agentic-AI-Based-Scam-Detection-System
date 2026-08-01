@@ -39,25 +39,25 @@ def process_memory(message: str, scam_type: str, current_risk_score: int) -> dic
         cursor.execute("SELECT COUNT(*) FROM scam_history")
         total_count = cursor.fetchone()[0]
         
-        # Calculate memory_score
         memory_score = 0
         repeat_flag = False
         
-        if same_type_count > 0:
-            memory_score += 20
-            repeat_flag = True
+        if scam_type and scam_type.lower() != "none":
+            if same_type_count > 0:
+                memory_score += 20
+                repeat_flag = True
+                
+            if total_count > 3:
+                memory_score += 30
+                
+            memory_score = min(memory_score, 100)
             
-        if total_count > 3:
-            memory_score += 30
-            
-        memory_score = min(memory_score, 100)
-        
-        # Insert current record
-        cursor.execute(
-            "INSERT INTO scam_history (message, scam_type, risk_score) VALUES (?, ?, ?)",
-            (message, scam_type, current_risk_score)
-        )
-        conn.commit()
+            # Insert current scam record into history
+            cursor.execute(
+                "INSERT INTO scam_history (message, scam_type, risk_score) VALUES (?, ?, ?)",
+                (message, scam_type, current_risk_score)
+            )
+            conn.commit()
         
     return {
         "past_scam_count": total_count,

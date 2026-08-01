@@ -15,7 +15,7 @@ def check_phone(phone):
     
     url = f"https://api.numlookupapi.com/v1/validate/{phone}?apikey={api_key}"
     try:
-        resp = requests.get(url, timeout=5)
+        resp = requests.get(url, timeout=1)
         if resp.status_code == 200:
             data = resp.json()
             line_type = data.get("line_type", "")
@@ -45,7 +45,7 @@ def check_email(email):
     url = f"https://api.zerobounce.net/v2/validate"
     params = {"api_key": api_key, "email": email}
     try:
-        resp = requests.get(url, params=params, timeout=5)
+        resp = requests.get(url, params=params, timeout=1)
         if resp.status_code == 200:
             data = resp.json()
             status = data.get("status", "")
@@ -84,7 +84,7 @@ def check_url(url_str):
     }
     
     try:
-        resp = requests.post(api_url, json=payload, timeout=5)
+        resp = requests.post(api_url, json=payload, timeout=1)
         if resp.status_code == 200:
             data = resp.json()
             matches = data.get("matches", [])

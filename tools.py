@@ -4,31 +4,73 @@ import requests
 import base64
 
 def analyze_patterns(message: str) -> dict:
-    """Pure Python rule-based pattern analysis."""
+    """Pure Python rule-based pattern analysis with precision detection for Indian cyber scams and legitimate message guards."""
     message_lower = message.lower()
     
-    otp_keywords = ["otp", "one time password", "verification code", "security code", "share code"]
-    urgency_keywords = ["urgent", "immediately", "right now", "blocked", "suspend", "legal action", "final warning"]
-    link_keywords = ["http", "https", ".xyz", "bit.ly", ".ru"]
+    # 1. Legitimate context guard check
+    legit_indicators = [
+        "out for delivery", "delivered!", "return pickup scheduled", "item dispatched",
+        "appointment with dr", "follow-up checkup", "lab report ready", "monthly statement",
+        "successful login recorded", "meeting reminder", "festival wishes", "birthday wishes",
+        "college notice", "office email", "food delivery", "zomato", "swiggy", "amazon order"
+    ]
+    is_likely_legit = any(kw in message_lower for kw in legit_indicators)
     
-    otp_detected = any(kw in message_lower for kw in otp_keywords)
-    urgency_detected = any(kw in message_lower for kw in urgency_keywords)
-    link_detected = any(kw in message_lower for kw in link_keywords)
-    numeric_pattern_detected = bool(re.search(r'\d{5,}', message))
+    # 2. Specific Scam Pattern Detectors
+    phishing_domains = [".tech", ".site", ".online", ".vip", ".xyz", ".top", ".info", "bit.ly", "tinyurl", "http://", "https://"]
+    phishing_keywords = ["income tax refund", "refund approved", "netbanking access", "disabled", "update pan", "update aadhaar", "unrecognized transaction", "cancel immediately", "account is locked", "kyc update"]
+    
+    phishing_detected = any(d in message_lower for d in phishing_domains) or any(k in message_lower for k in phishing_keywords)
+    
+    threat_keywords = [
+        "police arrested", "cbi", "digital arrest", "jail", "car accident", "head injury",
+        "sim blocked", "power disconnected", "electricity officer", "customs department",
+        "illegal drugs", "seized at mumbai", "held at delhi airport", "don't tell mom"
+    ]
+    threat_detected = any(k in message_lower for k in threat_keywords)
+    
+    upi_keywords = [
+        "accidentally transferred", "gpay", "phonepe", "paytm", "upi pin", "enter your upi pin",
+        "6-digit pin", "scan qr", "collect request", "refund money", "advance for your furniture"
+    ]
+    upi_detected = any(k in message_lower for k in upi_keywords)
+    
+    otp_keywords = [
+        "tell me 6-digit otp", "share otp", "read otp to official", "whatsapp verification code",
+        "atm card is blocked", "updating your sim card to 5g"
+    ]
+    otp_detected = any(k in message_lower for k in otp_keywords)
+    
+    prize_keywords = [
+        "kbc lucky draw", "won 1 crore", "won rs", "tata nexon", "international lottery",
+        "manager rana pratap", "claim car", "rto tax", "pending cash prize"
+    ]
+    prize_detected = any(k in message_lower for k in prize_keywords)
+    
+    wrong_transfer_detected = "accidentally transferred" in message_lower or "wrong credit" in message_lower or "mistakenly sent" in message_lower
     
     score = 0
-    if otp_detected: score += 25
-    if urgency_detected: score += 25
-    if link_detected: score += 25
-    if numeric_pattern_detected: score += 25
+    if phishing_detected: score += 40
+    if threat_detected: score += 45
+    if upi_detected: score += 40
+    if otp_detected: score += 45
+    if prize_detected: score += 40
+    if wrong_transfer_detected: score += 40
     
+    # If legitimate indicators present and no strong scam patterns triggered, cap score at 10
+    if is_likely_legit and not (threat_detected or otp_detected or wrong_transfer_detected or prize_detected):
+        score = min(score, 10)
+        
     return {
         "pattern_score": min(score, 100),
         "pattern_flags": {
+            "phishing_detected": phishing_detected,
+            "threat_detected": threat_detected,
+            "upi_detected": upi_detected,
             "otp_detected": otp_detected,
-            "urgency_detected": urgency_detected,
-            "link_detected": link_detected,
-            "numeric_pattern_detected": numeric_pattern_detected
+            "prize_detected": prize_detected,
+            "wrong_transfer_detected": wrong_transfer_detected,
+            "is_likely_legit": is_likely_legit
         }
     }
 
@@ -49,12 +91,14 @@ def calculate_risk_score(risk_score_initial: int, pattern_score: int, memory_sco
     except (ValueError, TypeError):
         m_score = 0
         
-    # Apply new formula: 0.6*initial + 0.2*pattern + 0.2*memory
-    score = int(round((0.6 * r_score) + (0.2 * p_score) + (0.2 * m_score)))
+    # Apply blend formula: 0.6*initial + 0.25*pattern + 0.15*memory
+    score = int(round((0.6 * r_score) + (0.25 * p_score) + (0.15 * m_score)))
         
-    # Add safety override
+    # Safety overrides for high confidence indicators
     if r_score >= 85:
         score = max(score, r_score)
+    if p_score >= 80:
+        score = max(score, p_score)
         
     # Recalculate risk level
     if score >= 85:

@@ -1,0 +1,1 @@
+id,message,actual_is_scam,predicted_is_scam,actual_scam_type,predicted_scam_type,risk_score,confidence,execution_time_ms,pattern_score,memory_score,verification_triggered,verification_result,risk_level,reason

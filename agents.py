@@ -1,16 +1,7 @@
 import os
 from dotenv import load_dotenv
-from crewai import Agent
-from langchain_google_genai import ChatGoogleGenerativeAI
 from tools import analyze_patterns, calculate_risk_score, generate_communication
-
 load_dotenv()
-
-llm = ChatGoogleGenerativeAI(
-    model="gemini-2.5-flash",
-    verbose=True,
-    google_api_key=os.getenv("GOOGLE_API_KEY")
-)
 
 # CrewAI ScamDetectionAgent removed - logic moved to default Gemini natively in input_tools
 

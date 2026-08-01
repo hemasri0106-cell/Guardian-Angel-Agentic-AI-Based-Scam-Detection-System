@@ -90,9 +90,17 @@ with col2:
                     
                 # 3. Scam Details
                 st.write("### Detection Details")
+                st.write(f"**Is Scam:** {'⚠️ Yes' if scam_detect.get('is_scam', False) else '✅ No'}")
                 st.write(f"**Scam Type:** {scam_detect.get('scam_type', 'None')}")
                 st.write(f"**Manipulation Tactic:** {scam_detect.get('manipulation_type', 'None')}")
                 st.write(f"**Confidence:** {scam_detect.get('confidence', 0)}%")
+                
+                reasons = scam_detect.get("reason", [])
+                if reasons:
+                    st.write("**Key Reasons & Evidence:**")
+                    for r in reasons:
+                        st.markdown(f"- {r}")
+
                 
                 # 4. External Verification (if present)
                 if ext_verify:
