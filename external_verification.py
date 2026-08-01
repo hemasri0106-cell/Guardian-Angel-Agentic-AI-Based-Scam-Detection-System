@@ -11,7 +11,9 @@ def extract_entities(text):
 def check_phone(phone):
     api_key = os.getenv("NUMLOOKUP_API_KEY")
     result = {"phone": phone, "risk_contribution": 0}
-    if not api_key: return result
+    if not api_key:
+        print("\nExternal Verification\n\nPhone Verification:\nSkipped (NumLookup missing API key)\n")
+        return result
     
     url = f"https://api.numlookupapi.com/v1/validate/{phone}?apikey={api_key}"
     try:
@@ -33,8 +35,16 @@ def check_phone(phone):
                 result["risk_contribution"] += 15
                 
             result["suspicious"] = result["risk_contribution"] > 0
+        elif resp.status_code in [401, 403]:
+            print("\nExternal Verification\n\nPhone Verification:\nSkipped (NumLookup invalid API key)\n")
+        elif resp.status_code == 429:
+            print("\nExternal Verification\n\nPhone Verification:\nSkipped (NumLookup quota exceeded)\n")
+        else:
+            print(f"\nExternal Verification\n\nPhone Verification:\nSkipped (NumLookup HTTP error)\n")
+    except requests.exceptions.Timeout:
+        print("\nExternal Verification\n\nPhone Verification:\nSkipped (NumLookup timeout)\n")
     except Exception as e:
-        print(f"NumLookup API Error: {e}")
+        print("\nExternal Verification\n\nPhone Verification:\nSkipped (NumLookup API error)\n")
     return result
 
 def check_email(email):

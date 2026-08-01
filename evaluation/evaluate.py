@@ -194,7 +194,7 @@ def run_evaluation_pipeline():
         return
 
     logger.info(f"Loading evaluation dataset from {dataset_path}...")
-    df_data = pd.read_csv(dataset_path).head(10)
+    df_data = pd.read_csv(dataset_path).head(100)
 
     total_messages = len(df_data)
     logger.info(f"Total benchmark samples loaded: {total_messages}")

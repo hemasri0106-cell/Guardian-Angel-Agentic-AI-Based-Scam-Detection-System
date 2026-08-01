@@ -1,7 +1,7 @@
 agent,avg_latency_ms,median_latency_ms,p95_latency_ms
-Input Agent,1012.17,976.4,1277.17
-Pattern Agent,0.22,0.19,0.34
-Memory Agent,8.11,6.84,16.04
-Risk Agent,0.28,0.18,0.83
-Verification Agent,375.56,234.67,906.04
-Communication Agent,2798.52,2422.77,6279.61
+Input Agent,1860.11,1146.63,7297.86
+Pattern Agent,0.18,0.16,0.31
+Memory Agent,7.63,6.65,14.99
+Risk Agent,0.23,0.16,0.75
+Verification Agent,177.77,0.0,942.89
+Communication Agent,2525.99,0.23,5762.69

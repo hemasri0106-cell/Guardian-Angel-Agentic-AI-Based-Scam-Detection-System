@@ -4,7 +4,7 @@ import traceback
 from google import genai
 from google.genai import types
 
-GLOBAL_RATE_LIMITED = True
+GLOBAL_RATE_LIMITED = False
 
 def _rule_based_fallback(input_data_clean):
     text_lower = input_data_clean.lower()
@@ -88,6 +88,7 @@ def process_input(input_data: str) -> dict:
     api_key = os.getenv("GOOGLE_API_KEY")
     
     if not api_key:
+        print("\n==============================\nGEMINI API CALLED: NO\nReason: API key missing\n==============================\n")
         return {"error": "GOOGLE_API_KEY is missing in the environment."}
         
     client = genai.Client(api_key=api_key)
@@ -380,6 +381,7 @@ Expected Output:
     
     global GLOBAL_RATE_LIMITED
     if GLOBAL_RATE_LIMITED:
+        print("\n==============================\nGEMINI API CALLED: NO\nReason: Fallback activated\n==============================\n")
         return _rule_based_fallback(input_data_clean)
 
     try:
@@ -426,11 +428,23 @@ Expected Output:
         else:
             if result_json.get("risk_score_initial", 0) < 50:
                 result_json["risk_score_initial"] = 85
+                
+        GLOBAL_RATE_LIMITED = False
+        
+        print("\n==============================")
+        print("GEMINI API CALLED")
+        print("Model:\ngemini-3.6-flash")
+        print(f"Raw Gemini Response:\n{raw_text}")
+        print(f"Parsed JSON:\n{json.dumps(result_json)}")
+        print("==============================\n")
         
         return result_json
     except Exception as api_err:
         if "429" in str(api_err) or "RESOURCE_EXHAUSTED" in str(api_err):
             GLOBAL_RATE_LIMITED = True
+            print("\n==============================\nGEMINI API CALLED: NO\nReason: Rate limit\n==============================\n")
+        else:
+            print(f"\n==============================\nGEMINI API CALLED: NO\nReason: Exception\n{api_err}\n==============================\n")
         return _rule_based_fallback(input_data_clean)
 
 

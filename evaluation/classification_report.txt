@@ -2,13 +2,13 @@
 
               precision    recall  f1-score   support
 
-  Legitimate     1.0000    1.0000    1.0000         5
-        Scam     1.0000    1.0000    1.0000         5
+  Legitimate     0.8846    1.0000    0.9388        46
+        Scam     1.0000    0.8889    0.9412        54
 
-    accuracy                         1.0000        10
-   macro avg     1.0000    1.0000    1.0000        10
-weighted avg     1.0000    1.0000    1.0000        10
+    accuracy                         0.9400       100
+   macro avg     0.9423    0.9444    0.9400       100
+weighted avg     0.9469    0.9400    0.9401       100
 
 Confusion Matrix:
-TN: 5 | FP: 0
-FN: 0 | TP: 5
+TN: 46 | FP: 0
+FN: 6 | TP: 48
