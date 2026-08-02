@@ -74,7 +74,7 @@ def _rule_based_fallback(input_data_clean):
         "risk_score_initial": risk_score,
         "confidence": 0.95,
         "reason": reasons,
-        "transcribed_text": input_data_clean
+        "transcribed_text": "[Audio transcription failed]" if (input_data_clean.lower().endswith('.mp3') or input_data_clean.lower().endswith('.wav')) else input_data_clean
     }
 
 def process_input(input_data: str) -> dict:
@@ -368,12 +368,12 @@ Expected Output:
             with open(input_data_clean, 'rb') as f:
                 audio_data = f.read()
                 
-            contents.append({
-                "inline_data": {
-                    "mime_type": mime_type,
-                    "data": audio_data
-                }
-            })
+            contents.append(
+                types.Part.from_bytes(
+                    data=audio_data,
+                    mime_type=mime_type
+                )
+            )
         except Exception as e:
             return {"error": f"Failed to read audio file: {e}"}
     else:
