@@ -49,12 +49,13 @@ export default function Detection() {
 
     try {
       let response;
+      const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000';
       if (inputType === 'text') {
-        response = await axios.post('http://localhost:8000/analyze', { message: textInput });
+        response = await axios.post(`${API_URL}/analyze`, { message: textInput });
       } else {
         const formData = new FormData();
         formData.append('file', audioFile as Blob);
-        response = await axios.post('http://localhost:8000/analyze-audio', formData, {
+        response = await axios.post(`${API_URL}/analyze-audio`, formData, {
           headers: { 'Content-Type': 'multipart/form-data' }
         });
       }
