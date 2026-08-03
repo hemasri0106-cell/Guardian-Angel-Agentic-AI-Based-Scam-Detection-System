@@ -21,10 +21,10 @@ Guardian Angel is an AI-powered scam detection system designed to protect senior
 - Fully deployed using React, FastAPI, Vercel, and Render
 
 ---
-# 📸 Application Preview
+# Application Preview
 
 <details>
-<summary><strong>🏠 Home Page</strong></summary>
+<summary><strong>Home Page</strong></summary>
 
 <br>
 
@@ -37,7 +37,7 @@ Guardian Angel is an AI-powered scam detection system designed to protect senior
 ---
 
 <details>
-<summary><strong>🚨 Scam Detection</strong></summary>
+<summary><strong>Scam Detection</strong></summary>
 
 <br>
 
@@ -50,7 +50,7 @@ Guardian Angel is an AI-powered scam detection system designed to protect senior
 ---
 
 <details>
-<summary><strong>📊 Dashboard</strong></summary>
+<summary><strong>Dashboard</strong></summary>
 
 <br>
 
@@ -63,7 +63,7 @@ Guardian Angel is an AI-powered scam detection system designed to protect senior
 ---
 
 <details>
-<summary><strong>📈 Evaluation Results</strong></summary>
+<summary><strong>Evaluation Results</strong></summary>
 
 <br>
 
