@@ -31,7 +31,7 @@ Guardian Angel is an AI-powered scam detection system designed to protect senior
 
 > Landing page introducing Guardian Angel and its key capabilities.
 
-![Home Page](assets/home.png)
+![Home Page](assets/home)
 
 </details>
 
