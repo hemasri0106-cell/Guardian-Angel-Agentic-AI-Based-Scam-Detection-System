@@ -12,12 +12,11 @@ Guardian Angel is an AI-powered scam detection system designed to protect senior
 
 ## Features
 
+- Agentic AI-powered scam detection using a hybrid multi-agent architecture
 - Detects phishing, UPI fraud, OTP scams, impersonation, emergency scams, and more
 - Supports both text messages and audio recordings
-- Uses Google Gemini for semantic scam analysis
-- Multi-agent architecture with specialized agents
+- Uses Google Gemini for intelligent scam analysis
 - Interactive dashboard with evaluation metrics
-- Generates voice warnings using Sarvam AI Text-to-Speech
 - External verification for suspicious URLs, emails, and phone numbers
 - Fully deployed using React, FastAPI, Vercel, and Render
 
@@ -44,7 +43,7 @@ Guardian Angel is an AI-powered scam detection system designed to protect senior
 
 > Analyze text messages or audio recordings and receive real-time scam classification, risk level, and personalized safety recommendations.
 
-![Scam Detection](assets/detection.png)
+![Scam Detection](assets/detection)
 
 </details>
 
@@ -57,7 +56,7 @@ Guardian Angel is an AI-powered scam detection system designed to protect senior
 
 > Interactive dashboard displaying scam statistics, execution latency, evaluation metrics, and overall system performance.
 
-![Dashboard](assets/dashboard.png)
+![Dashboard](assets/dashboard)
 
 </details>
 
@@ -70,7 +69,7 @@ Guardian Angel is an AI-powered scam detection system designed to protect senior
 
 > Performance evaluation including Accuracy, Precision, Recall, F1-Score, Confusion Matrix, and Agent Execution Latency.
 
-![Evaluation](assets/evaluation.png)
+![Evaluation](assets/evaluation)
 
 </details>
 
@@ -115,17 +114,19 @@ External Verification
 ### Backend
 - FastAPI
 - Python
+- Uvicorn
 
 ### AI & ML
-- Google Gemini
-- Pydantic
-- Regex-based Pattern Detection
+- Google Gemini API
+- Agentic AI Architecture
+- Rule-Based Pattern Analysis
+- Scikit-learn (Evaluation)
 
 ### Database
 - SQLite
 
 ### APIs
-- Sarvam AI (Text-to-Speech)
+- Google Gemini API
 - NumLookup
 - ZeroBounce
 
